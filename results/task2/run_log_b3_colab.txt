@@ -1,0 +1,25 @@
+10:57:34 == B b3_curriculum_window_K16 seed 6304
+10:57:49     b3_curriculum_window_K16 s6304 u=500 train_loss=3.3886 dev_mixed_acc=0.031 near=0.088 far=0.016
+10:57:56     b3_curriculum_window_K16 s6304 u=1000 train_loss=0.0057 dev_mixed_acc=0.225 near=1.000 far=0.016
+10:58:04     b3_curriculum_window_K16 s6304 u=1500 train_loss=0.0020 dev_mixed_acc=0.226 near=1.000 far=0.014
+10:58:11     b3_curriculum_window_K16 s6304 u=2000 train_loss=1.0535 dev_mixed_acc=0.232 near=1.000 far=0.016
+10:58:26     b3_curriculum_window_K16 s6304 u=3000 train_loss=3.0586 dev_mixed_acc=0.281 near=1.000 far=0.015
+10:58:49     b3_curriculum_window_K16 s6304 u=4500 train_loss=2.1387 dev_mixed_acc=0.489 near=1.000 far=0.015
+10:58:50    -> b3_curriculum_window_K16 s6304: test mixed acc @K16 = 0.501  near=1.000 far=0.015
+11:04:23 == B b3_curriculum_window_K16 seed 6305
+11:04:31     b3_curriculum_window_K16 s6305 u=500 train_loss=3.4016 dev_mixed_acc=0.030 near=0.086 far=0.016
+11:04:38     b3_curriculum_window_K16 s6305 u=1000 train_loss=0.0044 dev_mixed_acc=0.229 near=1.000 far=0.016
+11:04:46     b3_curriculum_window_K16 s6305 u=1500 train_loss=0.0013 dev_mixed_acc=0.229 near=1.000 far=0.017
+11:04:54     b3_curriculum_window_K16 s6305 u=2000 train_loss=1.0477 dev_mixed_acc=0.233 near=1.000 far=0.014
+11:05:10     b3_curriculum_window_K16 s6305 u=3000 train_loss=2.3999 dev_mixed_acc=0.445 near=0.994 far=0.017
+11:05:36     b3_curriculum_window_K16 s6305 u=4500 train_loss=2.1452 dev_mixed_acc=0.492 near=1.000 far=0.015
+11:05:37    -> b3_curriculum_window_K16 s6305: test mixed acc @K16 = 0.499  near=1.000 far=0.015
+11:11:06 == B b3_curriculum_window_K16 seed 6306
+11:11:14     b3_curriculum_window_K16 s6306 u=500 train_loss=3.3878 dev_mixed_acc=0.028 near=0.092 far=0.017
+11:11:22     b3_curriculum_window_K16 s6306 u=1000 train_loss=0.0064 dev_mixed_acc=0.234 near=1.000 far=0.018
+11:11:31     b3_curriculum_window_K16 s6306 u=1500 train_loss=0.0032 dev_mixed_acc=0.233 near=1.000 far=0.017
+11:11:39     b3_curriculum_window_K16 s6306 u=2000 train_loss=1.0462 dev_mixed_acc=0.232 near=1.000 far=0.019
+11:11:56     b3_curriculum_window_K16 s6306 u=3000 train_loss=2.1891 dev_mixed_acc=0.481 near=0.998 far=0.016
+11:12:20     b3_curriculum_window_K16 s6306 u=4500 train_loss=2.1275 dev_mixed_acc=0.492 near=1.000 far=0.016
+11:12:22    -> b3_curriculum_window_K16 s6306: test mixed acc @K16 = 0.502  near=1.000 far=0.013
+11:12:22 done in 1218s

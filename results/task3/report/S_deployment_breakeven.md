@@ -1,0 +1,11 @@
+           draft  gamma  upfront_cost_s  saving_ms_per_request_vs_target_only requests_to_amortise_vs_target_only  incremental_saving_vs_original_draft_ms  requests_to_amortise_vs_original
+off_policy_s6304      2      326.043315                            -26.874650                                None                                63.281086                       5152.302798
+off_policy_s6304      4      326.043315                           -221.524604                                None                                48.534542                       6717.758089
+off_policy_s6305      2      326.621701                            -33.904593                                None                                56.251143                       5806.490069
+off_policy_s6305      4      326.621701                           -176.538342                                None                                93.520805                       3492.503093
+ on_policy_s6304      2     2030.347165                            -92.434924                                None                                -2.279188                               NaN
+ on_policy_s6304      4     2030.347165                           -266.361697                                None                                 3.697449                     549121.014491
+ on_policy_s6305      2     2032.094365                            -22.322945                                None                                67.832790                      29957.404922
+ on_policy_s6305      4     2032.094365                           -182.923966                                None                                87.135181                      23321.169893
+        original      2        0.000000                            -90.155736                                None                                      NaN                               NaN
+        original      4        0.000000                           -270.059147                                None                                      NaN                               NaN

@@ -1,0 +1,8 @@
+{
+ "seconds": 231.685804605484,
+ "per_bank_ms": {
+  "teacher": 107199.66749900002,
+  "original_draft": 80174.09545700002
+ },
+ "note": "own re-implementation of setup_data.py --prefix-banks (staff script incompatible with transformers 4.57.1 generate())"
+}

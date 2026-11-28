@@ -1,0 +1,106 @@
+                      bank            draft         domain      fkl      rkl       tv    agree  exp_accept
+exact_spec_original_gamma4 off_policy_s6304           math 0.127375 0.175982 0.102695 0.904861    0.897305
+exact_spec_original_gamma4 off_policy_s6304 short_familiar 0.182409 0.223580 0.144450 0.859195    0.855550
+exact_spec_original_gamma4 off_policy_s6304  short_shifted 0.309469 0.447962 0.186832 0.821577    0.813168
+exact_spec_original_gamma4 off_policy_s6305           math 0.127806 0.182713 0.105270 0.905556    0.894730
+exact_spec_original_gamma4 off_policy_s6305 short_familiar 0.200470 0.264878 0.158751 0.853448    0.841249
+exact_spec_original_gamma4 off_policy_s6305  short_shifted 0.306261 0.458152 0.191025 0.813278    0.808975
+exact_spec_original_gamma4  on_policy_s6304           math 0.138610 0.219566 0.115900 0.901736    0.884100
+exact_spec_original_gamma4  on_policy_s6304 short_familiar 0.203488 0.268602 0.158621 0.839080    0.841379
+exact_spec_original_gamma4  on_policy_s6304  short_shifted 0.358763 0.468906 0.195591 0.817427    0.804409
+exact_spec_original_gamma4  on_policy_s6305           math 0.130908 0.194475 0.108037 0.907292    0.891963
+exact_spec_original_gamma4  on_policy_s6305 short_familiar 0.196026 0.244308 0.154308 0.841954    0.845692
+exact_spec_original_gamma4  on_policy_s6305  short_shifted 0.316488 0.464840 0.183750 0.817427    0.816250
+exact_spec_original_gamma4         original           math 0.143971 0.161938 0.101410 0.900000    0.898590
+exact_spec_original_gamma4         original short_familiar 0.335917 0.413687 0.205187 0.758621    0.794813
+exact_spec_original_gamma4         original  short_shifted 0.336473 0.428160 0.185768 0.817427    0.814232
+            original_draft off_policy_s6304           math 0.201868 0.232210 0.137794 0.863889    0.862206
+            original_draft off_policy_s6304 short_familiar 0.327497 0.353858 0.218371 0.765116    0.781629
+            original_draft off_policy_s6304  short_shifted 0.498931 0.678874 0.232002 0.823529    0.767998
+            original_draft off_policy_s6305           math 0.200506 0.241938 0.139844 0.857986    0.860156
+            original_draft off_policy_s6305 short_familiar 0.324845 0.364928 0.221278 0.770930    0.778722
+            original_draft off_policy_s6305  short_shifted 0.494203 0.674953 0.239563 0.805882    0.760437
+            original_draft  on_policy_s6304           math 0.200155 0.264339 0.146352 0.858333    0.853648
+            original_draft  on_policy_s6304 short_familiar 0.327102 0.373216 0.222624 0.762791    0.777376
+            original_draft  on_policy_s6304  short_shifted 0.529199 0.644383 0.238245 0.823529    0.761755
+            original_draft  on_policy_s6305           math 0.197088 0.251051 0.142933 0.859028    0.857067
+            original_draft  on_policy_s6305 short_familiar 0.326938 0.372495 0.224468 0.767442    0.775532
+            original_draft  on_policy_s6305  short_shifted 0.473738 0.641761 0.228017 0.823529    0.771983
+            original_draft         original           math 0.239052 0.234920 0.142566 0.856597    0.857434
+            original_draft         original short_familiar 0.467071 0.450558 0.254172 0.726744    0.745828
+            original_draft         original  short_shifted 0.597108 0.713171 0.238968 0.794118    0.761032
+      own_off_policy_s6304 off_policy_s6304           math 0.258541 0.275657 0.173176 0.817897    0.826824
+      own_off_policy_s6304 off_policy_s6304 short_familiar 0.302826 0.338912 0.213599 0.774052    0.786401
+      own_off_policy_s6304 off_policy_s6304  short_shifted 0.521318 0.585354 0.295251 0.679936    0.704749
+      own_off_policy_s6304 off_policy_s6305           math 0.256024 0.284487 0.175252 0.815460    0.824748
+      own_off_policy_s6304 off_policy_s6305 short_familiar 0.304768 0.355287 0.219191 0.791545    0.780809
+      own_off_policy_s6304 off_policy_s6305  short_shifted 0.516726 0.601080 0.299185 0.683121    0.700815
+      own_off_policy_s6304  on_policy_s6304           math 0.247016 0.294197 0.177523 0.822772    0.822477
+      own_off_policy_s6304  on_policy_s6304 short_familiar 0.299848 0.359301 0.220050 0.778426    0.779950
+      own_off_policy_s6304  on_policy_s6304  short_shifted 0.527734 0.596628 0.298943 0.691083    0.701057
+      own_off_policy_s6304  on_policy_s6305           math 0.246060 0.286810 0.175229 0.816156    0.824771
+      own_off_policy_s6304  on_policy_s6305 short_familiar 0.297765 0.357131 0.220334 0.781341    0.779666
+      own_off_policy_s6304  on_policy_s6305  short_shifted 0.506089 0.605993 0.296614 0.671975    0.703386
+      own_off_policy_s6304         original           math 0.312172 0.292439 0.183146 0.809889    0.816854
+      own_off_policy_s6304         original short_familiar 0.463341 0.486925 0.263546 0.721574    0.736454
+      own_off_policy_s6304         original  short_shifted 0.641379 0.652655 0.314428 0.628981    0.685572
+      own_off_policy_s6305 off_policy_s6304           math 0.276532 0.293519 0.194515 0.790503    0.805485
+      own_off_policy_s6305 off_policy_s6304 short_familiar 0.332711 0.375145 0.222334 0.768034    0.777666
+      own_off_policy_s6305 off_policy_s6304  short_shifted 0.476808 0.559491 0.282777 0.686120    0.717223
+      own_off_policy_s6305 off_policy_s6305           math 0.276560 0.302997 0.196404 0.791899    0.803596
+      own_off_policy_s6305 off_policy_s6305 short_familiar 0.336551 0.390293 0.228578 0.766620    0.771422
+      own_off_policy_s6305 off_policy_s6305  short_shifted 0.480046 0.571019 0.288337 0.682965    0.711663
+      own_off_policy_s6305  on_policy_s6304           math 0.268223 0.312806 0.199046 0.796089    0.800954
+      own_off_policy_s6305  on_policy_s6304 short_familiar 0.334734 0.397214 0.229713 0.759547    0.770287
+      own_off_policy_s6305  on_policy_s6304  short_shifted 0.482476 0.573453 0.288066 0.679811    0.711934
+      own_off_policy_s6305  on_policy_s6305           math 0.267895 0.309197 0.197002 0.795042    0.802998
+      own_off_policy_s6305  on_policy_s6305 short_familiar 0.335224 0.391753 0.226901 0.752475    0.773099
+      own_off_policy_s6305  on_policy_s6305  short_shifted 0.471730 0.574057 0.285079 0.686120    0.714921
+      own_off_policy_s6305         original           math 0.337616 0.310239 0.205121 0.782123    0.794879
+      own_off_policy_s6305         original short_familiar 0.487462 0.522985 0.273594 0.698727    0.726406
+      own_off_policy_s6305         original  short_shifted 0.576262 0.602770 0.299961 0.665615    0.700039
+       own_on_policy_s6304 off_policy_s6304           math 0.334317 0.348848 0.220770 0.754514    0.779230
+       own_on_policy_s6304 off_policy_s6304 short_familiar 0.323030 0.354811 0.229562 0.748212    0.770438
+       own_on_policy_s6304 off_policy_s6304  short_shifted 0.530887 0.635620 0.279297 0.706173    0.720703
+       own_on_policy_s6304 off_policy_s6305           math 0.333346 0.354473 0.222448 0.755903    0.777552
+       own_on_policy_s6304 off_policy_s6305 short_familiar 0.326168 0.363057 0.232563 0.751073    0.767437
+       own_on_policy_s6304 off_policy_s6305  short_shifted 0.521554 0.648623 0.282710 0.708642    0.717290
+       own_on_policy_s6304  on_policy_s6304           math 0.315819 0.354771 0.221222 0.760764    0.778778
+       own_on_policy_s6304  on_policy_s6304 short_familiar 0.317975 0.359629 0.231820 0.749642    0.768180
+       own_on_policy_s6304  on_policy_s6304  short_shifted 0.527713 0.620503 0.276140 0.718519    0.723860
+       own_on_policy_s6304  on_policy_s6305           math 0.310582 0.348370 0.218250 0.763194    0.781750
+       own_on_policy_s6304  on_policy_s6305 short_familiar 0.318960 0.362538 0.232720 0.758226    0.767280
+       own_on_policy_s6304  on_policy_s6305  short_shifted 0.515967 0.629015 0.275087 0.723457    0.724913
+       own_on_policy_s6304         original           math 0.403340 0.374467 0.234479 0.743056    0.765521
+       own_on_policy_s6304         original short_familiar 0.472552 0.478289 0.274379 0.689557    0.725621
+       own_on_policy_s6304         original  short_shifted 0.609643 0.641838 0.281823 0.708642    0.718177
+       own_on_policy_s6305 off_policy_s6304           math 0.323528 0.337914 0.214682 0.764583    0.785318
+       own_on_policy_s6305 off_policy_s6304 short_familiar 0.318097 0.353850 0.225838 0.747771    0.774162
+       own_on_policy_s6305 off_policy_s6304  short_shifted 0.430069 0.527760 0.259701 0.764574    0.740299
+       own_on_policy_s6305 off_policy_s6305           math 0.324360 0.351384 0.218312 0.761806    0.781688
+       own_on_policy_s6305 off_policy_s6305 short_familiar 0.318821 0.362396 0.228304 0.749045    0.771696
+       own_on_policy_s6305 off_policy_s6305  short_shifted 0.432245 0.543166 0.265943 0.755605    0.734057
+       own_on_policy_s6305  on_policy_s6304           math 0.308661 0.351743 0.217408 0.763889    0.782592
+       own_on_policy_s6305  on_policy_s6304 short_familiar 0.320497 0.373390 0.230772 0.759236    0.769228
+       own_on_policy_s6305  on_policy_s6304  short_shifted 0.441787 0.533631 0.263672 0.771300    0.736328
+       own_on_policy_s6305  on_policy_s6305           math 0.306270 0.345673 0.214385 0.767361    0.785615
+       own_on_policy_s6305  on_policy_s6305 short_familiar 0.317782 0.364323 0.227581 0.752866    0.772419
+       own_on_policy_s6305  on_policy_s6305  short_shifted 0.427438 0.533056 0.260053 0.760090    0.739947
+       own_on_policy_s6305         original           math 0.392833 0.363423 0.228188 0.739236    0.771812
+       own_on_policy_s6305         original short_familiar 0.479346 0.478181 0.270721 0.699363    0.729279
+       own_on_policy_s6305         original  short_shifted 0.525042 0.550140 0.273978 0.737668    0.726022
+                   teacher off_policy_s6304           math 0.184929 0.230519 0.135123 0.871528    0.864877
+                   teacher off_policy_s6304 short_familiar 0.257686 0.319094 0.184076 0.833061    0.815924
+                   teacher off_policy_s6304  short_shifted 0.310853 0.429405 0.190562 0.806962    0.809438
+                   teacher off_policy_s6305           math 0.188236 0.247243 0.140141 0.866667    0.859859
+                   teacher off_policy_s6305 short_familiar 0.262435 0.336566 0.190575 0.826514    0.809425
+                   teacher off_policy_s6305  short_shifted 0.310684 0.453530 0.197537 0.800633    0.802463
+                   teacher  on_policy_s6304           math 0.193052 0.274496 0.147970 0.868056    0.852030
+                   teacher  on_policy_s6304 short_familiar 0.258431 0.332783 0.189792 0.819967    0.810208
+                   teacher  on_policy_s6304  short_shifted 0.344055 0.450775 0.199270 0.797468    0.800730
+                   teacher  on_policy_s6305           math 0.191532 0.262678 0.144690 0.867361    0.855310
+                   teacher  on_policy_s6305 short_familiar 0.275424 0.360312 0.197191 0.811784    0.802809
+                   teacher  on_policy_s6305  short_shifted 0.317059 0.469054 0.196055 0.810127    0.803945
+                   teacher         original           math 0.210968 0.227018 0.137049 0.863542    0.862951
+                   teacher         original short_familiar 0.417551 0.488473 0.233221 0.752864    0.766779
+                   teacher         original  short_shifted 0.340775 0.401551 0.185734 0.813291    0.814266

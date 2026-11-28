@@ -1,0 +1,86 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795553833.510309     213 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20:57:42 model+data loaded in 53s
+20:58:06 calibration pass: 21.6s, 65536 tokens
+20:58:06 === baseline
+21:01:06     wiki 16.108  c4 14.962  dev 12.513  HS acc 0.5035/0.6945 (n=2000)
+21:02:15 === P1_s25
+21:03:30     wiki 21.330  c4 17.987  dev 14.571  HS acc 0.4512/0.5879 (n=512)
+21:03:30 === P2_s25
+21:04:44     wiki 16.550  c4 15.389  dev 12.775  HS acc 0.4688/0.5938 (n=512)
+21:04:44 === P1_s50
+21:07:51     wiki 127.795  c4 102.458  dev 87.866  HS acc 0.3245/0.4000 (n=2000)
+21:07:51 === P2_s50
+21:10:58     wiki 25.495  c4 21.223  dev 17.065  HS acc 0.4270/0.5810 (n=2000)
+21:10:58 === P1_s75
+21:12:09     wiki 1586655.202  c4 1217168.423  dev 1511734.224  HS acc 0.2832/0.2773 (n=512)
+21:12:09 === P2_s75
+21:13:21     wiki 63783.235  c4 51710.874  dev 29833.288  HS acc 0.2715/0.2988 (n=512)
+21:13:30   prune probe 0/196 model.layers.0.self_attn.q_proj: dNLL=0.00028
+21:15:07   prune probe 28/196 model.layers.4.self_attn.q_proj: dNLL=0.00059
+21:16:44   prune probe 56/196 model.layers.8.self_attn.q_proj: dNLL=0.00020
+21:18:21   prune probe 84/196 model.layers.12.self_attn.q_proj: dNLL=-0.00011
+21:19:58   prune probe 112/196 model.layers.16.self_attn.q_proj: dNLL=0.00060
+21:21:35   prune probe 140/196 model.layers.20.self_attn.q_proj: dNLL=0.00009
+21:23:13   prune probe 168/196 model.layers.24.self_attn.q_proj: dNLL=0.00026
+21:25:04   quant probe 0/196 model.layers.0.self_attn.q_proj: dNLL@2/3/4=[0.001, 0.0, 0.0]
+21:29:57   quant probe 28/196 model.layers.4.self_attn.q_proj: dNLL@2/3/4=[0.002, 0.0, 0.0]
+21:34:51   quant probe 56/196 model.layers.8.self_attn.q_proj: dNLL@2/3/4=[0.0028, 0.0001, 0.0001]
+21:39:43   quant probe 84/196 model.layers.12.self_attn.q_proj: dNLL@2/3/4=[0.0018, 0.0001, 0.0001]
+21:44:37   quant probe 112/196 model.layers.16.self_attn.q_proj: dNLL@2/3/4=[0.0031, 0.0006, 0.0004]
+21:49:31   quant probe 140/196 model.layers.20.self_attn.q_proj: dNLL@2/3/4=[0.0026, 0.0, 0.0]
+21:54:26   quant probe 168/196 model.layers.24.self_attn.q_proj: dNLL@2/3/4=[0.0013, 0.0, 0.0]
+21:59:18   P3 0.5 iso_loss lam=0.03: dev ppl 17.076
+21:59:27   P3 0.5 iso_loss lam=0.06: dev ppl 17.565
+21:59:36   P3 0.5 iso_loss lam=0.12: dev ppl 21.863
+21:59:45   P3 0.5 owl lam=0.03: dev ppl 16.829
+21:59:53   P3 0.5 owl lam=0.06: dev ppl 16.890
+22:00:02   P3 0.5 owl lam=0.12: dev ppl 17.568
+22:00:11   P3 0.5 block_cos lam=0.03: dev ppl 16.605
+22:00:20   P3 0.5 block_cos lam=0.06: dev ppl 16.714
+22:00:29   P3 0.5 block_cos lam=0.12: dev ppl 17.516
+22:00:38   P3 0.75 iso_loss lam=0.03: dev ppl 26510.303
+22:00:47   P3 0.75 iso_loss lam=0.06: dev ppl 20692.286
+22:00:57   P3 0.75 iso_loss lam=0.12: dev ppl 20232.767
+22:01:06   P3 0.75 owl lam=0.03: dev ppl 8633.990
+22:01:15   P3 0.75 owl lam=0.06: dev ppl 4024.967
+22:01:24   P3 0.75 owl lam=0.12: dev ppl 726.839
+22:01:33   P3 0.75 block_cos lam=0.03: dev ppl 593.501
+22:01:42   P3 0.75 block_cos lam=0.06: dev ppl 194.464
+22:01:51   P3 0.75 block_cos lam=0.12: dev ppl 159.236
+22:02:23   Q3 int4-budget iso_loss gamma=1.0: dev ppl 13.327 (1152842752/1152842752 B)
+22:02:55   Q3 int4-budget iso_loss gamma=0.5: dev ppl 13.501 (1152842752/1152842752 B)
+22:03:28   Q3 int4-budget rel_err gamma=1.0: dev ppl 13.603 (1152695296/1152842752 B)
+22:04:00   Q3 int4-budget rel_err gamma=0.5: dev ppl 15.070 (1152302080/1152842752 B)
+22:04:32   Q3 int3-budget iso_loss gamma=1.0: dev ppl 17.130 (989068288/989068288 B)
+22:05:04   Q3 int3-budget iso_loss gamma=0.5: dev ppl 18.714 (989068288/989068288 B)
+22:05:36   Q3 int3-budget rel_err gamma=1.0: dev ppl 19.992 (989068288/989068288 B)
+22:06:08   Q3 int3-budget rel_err gamma=0.5: dev ppl 20.990 (989019136/989068288 B)
+22:06:08 selection frozen (a6dec12456a104b4), 3166s
+22:06:08 === P3_s50
+22:09:14     wiki 24.253  c4 20.517  dev 16.605  HS acc 0.4215/0.5775 (n=2000)
+22:09:14 === P3_s75
+22:10:25     wiki 224.767  c4 161.777  dev 159.236  HS acc 0.2969/0.3535 (n=512)
+22:10:25 === Q1_b8
+22:11:40     wiki 16.085  c4 14.968  dev 12.517  HS acc 0.4629/0.5840 (n=512)
+22:11:40 === Q2_b8
+22:13:19     wiki 16.111  c4 14.968  dev 12.514  HS acc 0.4629/0.5859 (n=512)
+22:13:19 === Q1_b4
+22:16:32     wiki 18.897  c4 16.729  dev 13.593  HS acc 0.4895/0.6690 (n=2000)
+22:16:32 === Q2_b4
+22:20:09     wiki 17.781  c4 15.926  dev 13.109  HS acc 0.4925/0.6780 (n=2000)
+22:20:09 === Q1_b3
+22:23:20     wiki 40.536  c4 30.571  dev 24.184  HS acc 0.4075/0.5620 (n=2000)
+22:23:20 === Q2_b3
+22:26:55     wiki 31.102  c4 23.959  dev 18.743  HS acc 0.4440/0.6160 (n=2000)
+22:26:55 === Q3_int4budget
+22:30:33     wiki 17.821  c4 16.122  dev 13.327  HS acc 0.4820/0.6645 (n=2000)
+22:30:33 === Q3_int3budget
+22:34:07     wiki 26.523  c4 21.687  dev 17.130  HS acc 0.4375/0.6045 (n=2000)
+22:34:07 === S24_wanda_2to4
+22:35:25     wiki 68.025  c4 51.440  dev 43.757  HS acc 0.3516/0.4473 (n=512)
+22:35:25 === AWQ_rescale_only_b4
+22:37:04     wiki 16.109  c4 14.962  dev 12.513  HS acc 0.4648/0.5820 (n=512)
+22:37:04 done
+report written to /kaggle/working/results/report

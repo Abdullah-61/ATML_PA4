@@ -1,0 +1,11 @@
+{
+ "seed": 6304,
+ "smoke": false,
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "Tesla T4",
+ "stages": [
+  "B"
+ ],
+ "repo": "/kaggle/working/atml-pa4-datasets"
+}

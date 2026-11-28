@@ -1,0 +1,10 @@
+          prompt_id         domain  position       tv  off_policy_s6304  off_policy_s6305  on_policy_s6304  on_policy_s6305  original
+         GSM8K-0023           math        51 0.960765          0.951759          0.945877         0.854478         0.946283  0.960765
+ SHORT-shifted-0014  short_shifted         1 0.950395          0.765760          0.815334         0.930302         0.881384  0.950395
+SHORT-familiar-0005 short_familiar        28 0.949743          0.631566          0.550098         0.614135         0.849954  0.949743
+         GSM8K-0035           math        36 0.934472          0.894679          0.939405         0.873928         0.857785  0.934472
+SHORT-familiar-0005 short_familiar        13 0.924614          0.532361          0.406472         0.287545         0.121884  0.924614
+         GSM8K-0000           math        51 0.921697          0.930216          0.927317         0.863045         0.897906  0.921697
+ SHORT-shifted-0026  short_shifted        64 0.863691          0.797256          0.691652         0.866532         0.768816  0.863691
+ SHORT-shifted-0008  short_shifted         1 0.853234          0.732017          0.855597         0.939428         0.856481  0.853234
+SHORT-familiar-0001 short_familiar        12 0.839221          0.423979          0.409385         0.432133         0.508236  0.839221

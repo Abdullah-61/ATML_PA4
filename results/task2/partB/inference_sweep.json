@@ -1,0 +1,202 @@
+[
+ {
+  "method": "dense_sdpa",
+  "T": 256,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.1235679984092712,
+  "ms_mean": 1.1365887880325318,
+  "ms_std": 0.03051427293662746,
+  "peak_alloc_mb": 2.75
+ },
+ {
+  "method": "dense_sdpa",
+  "T": 1024,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.570464015007019,
+  "ms_mean": 1.6140191912651063,
+  "ms_std": 0.08688182722355693,
+  "peak_alloc_mb": 11.0
+ },
+ {
+  "method": "dense_sdpa",
+  "T": 4096,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 13.403808116912842,
+  "ms_mean": 13.504374504089355,
+  "ms_std": 0.2981784848989704,
+  "peak_alloc_mb": 44.0
+ },
+ {
+  "method": "dense_sdpa",
+  "T": 8192,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 43.79507064819336,
+  "ms_mean": 43.73994827270508,
+  "ms_std": 0.3401602725537833,
+  "peak_alloc_mb": 88.0
+ },
+ {
+  "method": "window_dense_mask",
+  "T": 256,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.2738080024719238,
+  "ms_mean": 1.2936768054962158,
+  "ms_std": 0.051532062235054764,
+  "peak_alloc_mb": 2.875
+ },
+ {
+  "method": "window_dense_mask",
+  "T": 1024,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 2.2988799810409546,
+  "ms_mean": 2.3063711643218996,
+  "ms_std": 0.04528171152394457,
+  "peak_alloc_mb": 13.0
+ },
+ {
+  "method": "window_dense_mask",
+  "T": 4096,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 24.90892791748047,
+  "ms_mean": 25.007548904418947,
+  "ms_std": 0.25215130196216684,
+  "peak_alloc_mb": 120.0
+ },
+ {
+  "method": "window_dense_mask",
+  "T": 8192,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 93.39345932006836,
+  "ms_mean": 93.35897750854492,
+  "ms_std": 0.27414297410177313,
+  "peak_alloc_mb": 432.0
+ },
+ {
+  "method": "dilated_dense_mask",
+  "T": 256,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.5665599703788757,
+  "ms_mean": 1.6266719937324523,
+  "ms_std": 0.09184458763356332,
+  "peak_alloc_mb": 3.0
+ },
+ {
+  "method": "dilated_dense_mask",
+  "T": 1024,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 2.336016058921814,
+  "ms_mean": 2.3470336198806763,
+  "ms_std": 0.03465515296682727,
+  "peak_alloc_mb": 27.390625
+ },
+ {
+  "method": "dilated_dense_mask",
+  "T": 4096,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 26.558655738830566,
+  "ms_mean": 26.643382263183593,
+  "ms_std": 0.20428488807521047,
+  "peak_alloc_mb": 358.0625
+ },
+ {
+  "method": "dilated_dense_mask",
+  "T": 8192,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 96.3879508972168,
+  "ms_mean": 96.54552612304687,
+  "ms_std": 0.6504117565509641,
+  "peak_alloc_mb": 1388.125
+ },
+ {
+  "method": "linear_quadratic_form",
+  "T": 256,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.686527967453003,
+  "ms_mean": 1.7019359707832336,
+  "ms_std": 0.05305898140903974,
+  "peak_alloc_mb": 5.8125
+ },
+ {
+  "method": "linear_quadratic_form",
+  "T": 1024,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 3.2930400371551514,
+  "ms_mean": 3.2603935956954957,
+  "ms_std": 0.18796654308153374,
+  "peak_alloc_mb": 72.0
+ },
+ {
+  "method": "linear_quadratic_form",
+  "T": 4096,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 40.1477108001709,
+  "ms_mean": 40.2002140045166,
+  "ms_std": 0.3162669148100608,
+  "peak_alloc_mb": 1068.0
+ },
+ {
+  "method": "linear_quadratic_form",
+  "T": 8192,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 156.12062072753906,
+  "ms_mean": 156.19332885742188,
+  "ms_std": 1.9621822831528701,
+  "peak_alloc_mb": 4216.0
+ },
+ {
+  "method": "linear_recurrent_prefix",
+  "T": 256,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 1.7451040148735046,
+  "ms_mean": 1.7786304116249085,
+  "ms_std": 0.08068964539127065,
+  "peak_alloc_mb": 25.75
+ },
+ {
+  "method": "linear_recurrent_prefix",
+  "T": 1024,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 4.473583936691284,
+  "ms_mean": 4.485536003112793,
+  "ms_std": 0.051836724387241004,
+  "peak_alloc_mb": 103.0
+ },
+ {
+  "method": "linear_recurrent_prefix",
+  "T": 4096,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 15.988064289093018,
+  "ms_mean": 15.983888149261475,
+  "ms_std": 0.0874353654740121,
+  "peak_alloc_mb": 412.0
+ },
+ {
+  "method": "linear_recurrent_prefix",
+  "T": 8192,
+  "B": 2,
+  "status": "ok",
+  "ms_median": 31.71791934967041,
+  "ms_mean": 31.765052604675294,
+  "ms_std": 0.20212283319902052,
+  "peak_alloc_mb": 824.0
+ }
+]

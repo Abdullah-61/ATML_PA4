@@ -1,0 +1,37 @@
+           model            decoding         domain  n  correct  extractable  truncated  mean_tokens format_compliant
+off_policy_s6304              greedy           math 60 0.450000     1.000000   0.033333   264.933333              NaN
+off_policy_s6304              greedy short_familiar 30 1.000000     1.000000   0.200000    16.200000         0.333333
+off_policy_s6304              greedy  short_shifted 30 1.000000     1.000000   0.200000    11.900000         0.466667
+off_policy_s6304 temperature1_sample           math 60 0.100000     0.983333   0.716667   438.766667              NaN
+off_policy_s6304 temperature1_sample short_familiar 30 0.900000     1.000000   0.433333    18.033333         0.333333
+off_policy_s6304 temperature1_sample  short_shifted 30 0.800000     1.000000   0.200000    12.466667         0.433333
+off_policy_s6305              greedy           math 60 0.483333     1.000000   0.066667   295.750000              NaN
+off_policy_s6305              greedy short_familiar 30 1.000000     1.000000   0.300000    18.366667         0.333333
+off_policy_s6305              greedy  short_shifted 30 1.000000     1.000000   0.100000     7.666667         0.666667
+off_policy_s6305 temperature1_sample           math 60 0.100000     1.000000   0.800000   455.300000              NaN
+off_policy_s6305 temperature1_sample short_familiar 30 0.733333     1.000000   0.466667    18.533333         0.333333
+off_policy_s6305 temperature1_sample  short_shifted 30 0.833333     1.000000   0.333333    14.400000         0.533333
+ on_policy_s6304              greedy           math 60 0.383333     1.000000   0.066667   290.866667              NaN
+ on_policy_s6304              greedy short_familiar 30 1.000000     1.000000   0.333333    16.533333         0.333333
+ on_policy_s6304              greedy  short_shifted 30 1.000000     1.000000   0.000000     4.766667         0.833333
+ on_policy_s6304 temperature1_sample           math 60 0.016667     1.000000   0.883333   478.450000              NaN
+ on_policy_s6304 temperature1_sample short_familiar 30 0.866667     1.000000   0.533333    19.733333         0.333333
+ on_policy_s6304 temperature1_sample  short_shifted 30 0.733333     1.000000   0.233333    11.666667         0.466667
+ on_policy_s6305              greedy           math 60 0.483333     1.000000   0.033333   296.500000              NaN
+ on_policy_s6305              greedy short_familiar 30 1.000000     1.000000   0.333333    14.066667         0.333333
+ on_policy_s6305              greedy  short_shifted 30 1.000000     1.000000   0.033333     6.566667              0.7
+ on_policy_s6305 temperature1_sample           math 60 0.050000     0.983333   0.783333   461.266667              NaN
+ on_policy_s6305 temperature1_sample short_familiar 30 0.900000     1.000000   0.400000    16.933333         0.333333
+ on_policy_s6305 temperature1_sample  short_shifted 30 0.766667     1.000000   0.300000    13.066667              0.4
+        original              greedy           math 60 0.466667     1.000000   0.050000   298.350000              NaN
+        original              greedy short_familiar 30 0.700000     1.000000   0.333333    15.033333         0.333333
+        original              greedy  short_shifted 30 1.000000     1.000000   0.033333     5.733333         0.766667
+        original temperature1_sample           math 60 0.216667     1.000000   0.450000   391.983333              NaN
+        original temperature1_sample short_familiar 30 0.733333     1.000000   0.566667    20.666667         0.333333
+        original temperature1_sample  short_shifted 30 0.866667     1.000000   0.233333    11.666667         0.633333
+     target_1.5B              greedy           math 60 0.666667     1.000000   0.050000   293.816667              NaN
+     target_1.5B              greedy short_familiar 30 1.000000     1.000000   0.333333    17.900000         0.333333
+     target_1.5B              greedy  short_shifted 30 1.000000     1.000000   0.133333     9.000000         0.666667
+     target_1.5B temperature1_sample           math 60 0.433333     1.000000   0.333333   352.183333              NaN
+     target_1.5B temperature1_sample short_familiar 30 0.866667     1.000000   0.466667    18.333333         0.333333
+     target_1.5B temperature1_sample  short_shifted 30 0.966667     1.000000   0.166667    11.800000              0.6

@@ -1,0 +1,13 @@
+               k  count
+gamma0_accepted0      4
+gamma1_accepted0      8
+gamma1_accepted1     45
+gamma2_accepted0      7
+gamma2_accepted1      4
+gamma2_accepted2     27
+gamma3_accepted1      1
+gamma4_accepted0      5
+gamma4_accepted1      5
+gamma4_accepted2      3
+gamma4_accepted3      1
+gamma4_accepted4     12

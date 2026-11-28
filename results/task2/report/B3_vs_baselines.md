@@ -1,0 +1,7 @@
+            intervention                                                    reference  test_set  intervention_acc  reference_acc      diff     ci_lo     ci_hi  n_seeds  n_sequences              per_seed_diff
+b3_curriculum_window_K16               window_K16_mixed (baseline (trained on mixed))  K16_near          0.999898       0.070414  0.929484  0.927815  0.931194        3         1024     [0.9302, 0.9282, 0.93]
+b3_curriculum_window_K16               window_K16_mixed (baseline (trained on mixed))   K16_far          0.014262       0.014181  0.000081 -0.001282  0.001567        3         1024    [0.0012, 0.001, -0.002]
+b3_curriculum_window_K16               window_K16_mixed (baseline (trained on mixed)) K16_mixed          0.500570       0.041728  0.458842  0.451680  0.466410        3         1024   [0.4576, 0.4585, 0.4604]
+b3_curriculum_window_K16 window_K16_near (near-only reference (trained on near only))  K16_near          0.999898       1.000000 -0.000102 -0.000203 -0.000020        3         1024    [0.0, -0.0002, -0.0001]
+b3_curriculum_window_K16 window_K16_near (near-only reference (trained on near only))   K16_far          0.014262       0.015625 -0.001363 -0.002788  0.000021        3         1024 [-0.0006, 0.0002, -0.0037]
+b3_curriculum_window_K16 window_K16_near (near-only reference (trained on near only)) K16_mixed          0.500570       0.224284  0.276286  0.269550  0.283143        3         1024   [0.2766, 0.2752, 0.2771]

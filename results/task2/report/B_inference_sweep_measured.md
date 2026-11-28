@@ -1,0 +1,21 @@
+                 method    T  B status  ms_median    ms_mean   ms_std  peak_alloc_mb
+             dense_sdpa  256  2     ok   1.123568   1.136589 0.030514       2.750000
+             dense_sdpa 1024  2     ok   1.570464   1.614019 0.086882      11.000000
+             dense_sdpa 4096  2     ok  13.403808  13.504375 0.298178      44.000000
+             dense_sdpa 8192  2     ok  43.795071  43.739948 0.340160      88.000000
+      window_dense_mask  256  2     ok   1.273808   1.293677 0.051532       2.875000
+      window_dense_mask 1024  2     ok   2.298880   2.306371 0.045282      13.000000
+      window_dense_mask 4096  2     ok  24.908928  25.007549 0.252151     120.000000
+      window_dense_mask 8192  2     ok  93.393459  93.358978 0.274143     432.000000
+     dilated_dense_mask  256  2     ok   1.566560   1.626672 0.091845       3.000000
+     dilated_dense_mask 1024  2     ok   2.336016   2.347034 0.034655      27.390625
+     dilated_dense_mask 4096  2     ok  26.558656  26.643382 0.204285     358.062500
+     dilated_dense_mask 8192  2     ok  96.387951  96.545526 0.650412    1388.125000
+  linear_quadratic_form  256  2     ok   1.686528   1.701936 0.053059       5.812500
+  linear_quadratic_form 1024  2     ok   3.293040   3.260394 0.187967      72.000000
+  linear_quadratic_form 4096  2     ok  40.147711  40.200214 0.316267    1068.000000
+  linear_quadratic_form 8192  2     ok 156.120621 156.193329 1.962182    4216.000000
+linear_recurrent_prefix  256  2     ok   1.745104   1.778630 0.080690      25.750000
+linear_recurrent_prefix 1024  2     ok   4.473584   4.485536 0.051837     103.000000
+linear_recurrent_prefix 4096  2     ok  15.988064  15.983888 0.087435     412.000000
+linear_recurrent_prefix 8192  2     ok  31.717919  31.765053 0.202123     824.000000

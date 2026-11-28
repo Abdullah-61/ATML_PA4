@@ -1,0 +1,37 @@
+                       model  K_test regime_test  acc_mean  acc_std  loss_mean  n_seeds
+dense_K16_mixed+testtime_W64       4         far  0.014893 0.001485   7.777118        3
+dense_K16_mixed+testtime_W64       4       mixed  0.259928 0.000614   5.859550        3
+dense_K16_mixed+testtime_W64       4        near  0.998861 0.000987   0.007149        3
+dense_K16_mixed+testtime_W64       8         far  0.015015 0.000244   7.844518        3
+dense_K16_mixed+testtime_W64       8       mixed  0.243083 0.000672   5.994858        3
+dense_K16_mixed+testtime_W64       8        near  0.999105 0.000429   0.004182        3
+dense_K16_mixed+testtime_W64      16         far  0.015218 0.000658   7.782550        3
+dense_K16_mixed+testtime_W64      16       mixed  0.223857 0.000675   6.352359        3
+dense_K16_mixed+testtime_W64      16        near  1.000000 0.000000   0.000438        3
+ dense_K16_near+testtime_W64       4         far  0.014648 0.001761   6.387888        3
+ dense_K16_near+testtime_W64       4       mixed  0.259033 0.001998   4.853831        3
+ dense_K16_near+testtime_W64       4        near  0.997884 0.000987   0.010481        3
+ dense_K16_near+testtime_W64       8         far  0.014893 0.001043   6.414876        3
+ dense_K16_near+testtime_W64       8       mixed  0.242839 0.001516   5.018612        3
+ dense_K16_near+testtime_W64       8        near  0.999023 0.000953   0.006518        3
+ dense_K16_near+testtime_W64      16         far  0.015869 0.000280   6.374541        3
+ dense_K16_near+testtime_W64      16       mixed  0.224752 0.000979   5.261841        3
+ dense_K16_near+testtime_W64      16        near  1.000000 0.000000   0.000221        3
+ dense_K4_mixed+testtime_W64       4         far  0.016113 0.002329   6.540066        3
+ dense_K4_mixed+testtime_W64       4       mixed  0.260498 0.001064   4.876670        3
+ dense_K4_mixed+testtime_W64       4        near  1.000000 0.000000   0.000415        3
+ dense_K4_mixed+testtime_W64       8         far  0.014323 0.001657   6.539434        3
+ dense_K4_mixed+testtime_W64       8       mixed  0.158244 0.004431   5.727737        3
+ dense_K4_mixed+testtime_W64       8        near  0.657023 0.020908   2.797442        3
+ dense_K4_mixed+testtime_W64      16         far  0.017090 0.001177   6.521335        3
+ dense_K4_mixed+testtime_W64      16       mixed  0.076274 0.003756   6.451804        3
+ dense_K4_mixed+testtime_W64      16        near  0.354167 0.018088   5.213873        3
+ dense_K8_mixed+testtime_W64       4         far  0.016439 0.002308   7.184926        3
+ dense_K8_mixed+testtime_W64       4       mixed  0.259359 0.001016   5.352556        3
+ dense_K8_mixed+testtime_W64       4        near  0.999512 0.000244   0.002975        3
+ dense_K8_mixed+testtime_W64       8         far  0.015503 0.000953   7.197575        3
+ dense_K8_mixed+testtime_W64       8       mixed  0.243083 0.000508   5.554422        3
+ dense_K8_mixed+testtime_W64       8        near  0.999959 0.000070   0.000497        3
+ dense_K8_mixed+testtime_W64      16         far  0.016032 0.001206   7.199151        3
+ dense_K8_mixed+testtime_W64      16       mixed  0.110413 0.002806   6.673076        3
+ dense_K8_mixed+testtime_W64      16        near  0.536438 0.002418   3.826905        3

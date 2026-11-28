@@ -1,0 +1,5 @@
+method,kv_cache_bytes_per_layer,linear_state_bytes_per_layer,total_state_bytes_per_layer,pairs_per_head[dense],pairs_per_head[window],pairs_per_head[linear],pairs_per_head[dilated]
+dense,262144,0,262144,32896.0,,,
+window,65536,0,65536,,14368.0,,
+linear,0,16896,16896,,,32896.0,
+dilated,162304,0,162304,,14368.0,,8320.0

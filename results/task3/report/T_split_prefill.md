@@ -1,0 +1,9 @@
+ model  prompt  max_abs_diff_one_split  max_abs_diff_two_splits  argmax_equal
+target       0                0.025391                 0.039062          True
+ draft       0                0.026367                 0.039062          True
+target       1                0.023438                 0.033203          True
+ draft       1                0.023438                 0.050781          True
+target       2                0.025391                 0.031250          True
+ draft       2                0.023926                 0.042969          True
+target       3                0.031250                 0.042969          True
+ draft       3                0.024414                 0.042969          True

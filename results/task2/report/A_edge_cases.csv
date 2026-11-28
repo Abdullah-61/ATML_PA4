@@ -1,0 +1,13 @@
+case,dtype,method,finite,fwd_rel_l2,fwd_max_abs,dq_rel_l2,masked_row_max_abs,masked_row_nan
+extreme_scores(x6),fp16,dense,True,0.0030717651825398207,0.07780313491821289,0.012528211809694767,,
+extreme_scores(x6),fp16,tiled_128,True,0.0030648717656731606,0.07780313491821289,0.012500605545938015,,
+extreme_scores(x6),fp16,sdpa_default,True,0.00015061907470226288,0.001251220703125,0.0010017487220466137,,
+extreme_scores(x6),fp16,sdpa_math,True,0.00014934966748114675,0.001251220703125,0.0002940034319180995,,
+all_masked_row,fp16,dense(explicit mask),True,,,,0.0,
+all_masked_row,fp16,sdpa(bool mask),True,,,,,False
+extreme_scores(x6),fp32,dense,True,0.0,0.0,0.0,,
+extreme_scores(x6),fp32,tiled_128,True,6.795820439720046e-08,1.1920928955078125e-06,2.5233941869373666e-07,,
+extreme_scores(x6),fp32,sdpa_default,True,4.5256538783178257e-07,9.5367431640625e-06,4.359140802989714e-06,,
+extreme_scores(x6),fp32,sdpa_math,True,1.0436085631226888e-06,3.1948089599609375e-05,4.0233003346656915e-06,,
+all_masked_row,fp32,dense(explicit mask),True,,,,0.0,
+all_masked_row,fp32,sdpa(bool mask),True,,,,,False

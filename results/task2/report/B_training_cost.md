@@ -1,0 +1,15 @@
+                   model  K_train regime_train    kind  n_params  train_s_mean  peak_mem_mb  final_train_loss  seeds
+b3_curriculum_window_K16       16        mixed  custom    461312     71.689907   375.977051          2.137117      3
+         dense_K16_mixed       16        mixed   dense    461312     59.304831   376.852051          0.000334      3
+          dense_K16_near       16         near   dense    461312     59.596038   376.852051          0.000229      3
+          dense_K4_mixed        4        mixed   dense    461312     59.706702   376.805176          0.000373      3
+          dense_K8_mixed        8        mixed   dense    461312     60.215710   376.820801          0.000410      3
+       dilated_K16_mixed       16        mixed dilated    461312     75.394519   377.102051          3.228947      3
+        dilated_K4_mixed        4        mixed dilated    461312     74.728451   377.055176          1.459329      3
+        linear_K16_mixed       16        mixed  linear    461312     77.545411   760.914551          1.588247      3
+         linear_K4_mixed        4        mixed  linear    461312     76.827750   760.867676          0.020880      3
+         linear_K8_mixed        8        mixed  linear    461312     76.463494   760.883301          0.713716      3
+        window_K16_mixed       16        mixed  window    461312     72.538752   376.977051          3.884196      3
+         window_K16_near       16         near  window    461312     70.093413   376.977051          0.000197      3
+          window_K4_near        4         near  window    461312     69.243182   376.930176          0.000294      3
+          window_K8_near        8         near  window    461312     68.860337   376.945801          0.000452      3

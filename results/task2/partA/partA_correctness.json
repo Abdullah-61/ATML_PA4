@@ -1,0 +1,1211 @@
+{
+ "meta": {
+  "B": 2,
+  "H": 4,
+  "d": 64,
+  "lengths": [
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   8192
+  ],
+  "reps": 10,
+  "warmup": 3,
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "reference": "dense FP32 on dtype-rounded inputs",
+  "seed": 6304,
+  "notes": "tiled backward = autograd through the Python loop (stores per-tile intermediates); not a fused kernel"
+ },
+ "causality": [
+  {
+   "dtype": "fp16",
+   "method": "dense",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.9051513671875
+  },
+  {
+   "dtype": "fp16",
+   "method": "tiled_128",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.9129638671875
+  },
+  {
+   "dtype": "fp16",
+   "method": "sdpa_default",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.9051513671875
+  },
+  {
+   "dtype": "fp16",
+   "method": "sdpa_flash",
+   "error": "No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "method": "sdpa_efficient",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.9051513671875
+  },
+  {
+   "dtype": "fp16",
+   "method": "sdpa_math",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.9051513671875
+  },
+  {
+   "dtype": "fp16",
+   "method": "sdpa_cudnn",
+   "error": "No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "method": "dense",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.907387733459473
+  },
+  {
+   "dtype": "fp32",
+   "method": "tiled_128",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.907387733459473
+  },
+  {
+   "dtype": "fp32",
+   "method": "sdpa_default",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.907387733459473
+  },
+  {
+   "dtype": "fp32",
+   "method": "sdpa_flash",
+   "error": "No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "method": "sdpa_efficient",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.907387733459473
+  },
+  {
+   "dtype": "fp32",
+   "method": "sdpa_math",
+   "max_abs_change_past": 0.0,
+   "max_abs_change_future": 9.907388687133789
+  },
+  {
+   "dtype": "fp32",
+   "method": "sdpa_cudnn",
+   "error": "No available kernel. Aborting execution."
+  }
+ ],
+ "edge_cases": [
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp16",
+   "method": "dense",
+   "finite": true,
+   "fwd_rel_l2": 0.0030717651825398207,
+   "fwd_max_abs": 0.07780313491821289,
+   "dq_rel_l2": 0.012528211809694767
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp16",
+   "method": "tiled_128",
+   "finite": true,
+   "fwd_rel_l2": 0.0030648717656731606,
+   "fwd_max_abs": 0.07780313491821289,
+   "dq_rel_l2": 0.012500605545938015
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp16",
+   "method": "sdpa_default",
+   "finite": true,
+   "fwd_rel_l2": 0.00015061907470226288,
+   "fwd_max_abs": 0.001251220703125,
+   "dq_rel_l2": 0.0010017487220466137
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp16",
+   "method": "sdpa_math",
+   "finite": true,
+   "fwd_rel_l2": 0.00014934966748114675,
+   "fwd_max_abs": 0.001251220703125,
+   "dq_rel_l2": 0.0002940034319180995
+  },
+  {
+   "case": "all_masked_row",
+   "dtype": "fp16",
+   "method": "dense(explicit mask)",
+   "finite": true,
+   "masked_row_max_abs": 0.0
+  },
+  {
+   "case": "all_masked_row",
+   "dtype": "fp16",
+   "method": "sdpa(bool mask)",
+   "finite": true,
+   "masked_row_nan": false
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp32",
+   "method": "dense",
+   "finite": true,
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp32",
+   "method": "tiled_128",
+   "finite": true,
+   "fwd_rel_l2": 6.795820439720046e-08,
+   "fwd_max_abs": 1.1920928955078125e-06,
+   "dq_rel_l2": 2.5233941869373666e-07
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp32",
+   "method": "sdpa_default",
+   "finite": true,
+   "fwd_rel_l2": 4.5256538783178257e-07,
+   "fwd_max_abs": 9.5367431640625e-06,
+   "dq_rel_l2": 4.359140802989714e-06
+  },
+  {
+   "case": "extreme_scores(x6)",
+   "dtype": "fp32",
+   "method": "sdpa_math",
+   "finite": true,
+   "fwd_rel_l2": 1.0436085631226888e-06,
+   "fwd_max_abs": 3.1948089599609375e-05,
+   "dq_rel_l2": 4.0233003346656915e-06
+  },
+  {
+   "case": "all_masked_row",
+   "dtype": "fp32",
+   "method": "dense(explicit mask)",
+   "finite": true,
+   "masked_row_max_abs": 0.0
+  },
+  {
+   "case": "all_masked_row",
+   "dtype": "fp32",
+   "method": "sdpa(bool mask)",
+   "finite": true,
+   "masked_row_nan": false
+  }
+ ],
+ "tile_sweep": [
+  {
+   "dtype": "fp16",
+   "block_q": 32,
+   "block_k": 32,
+   "fwd_rel_l2": 0.0004684047307819128,
+   "dq_rel_l2": 0.0007906399550847709,
+   "fwd_max_abs_vs_tile128": 0.00048828125
+  },
+  {
+   "dtype": "fp16",
+   "block_q": 64,
+   "block_k": 64,
+   "fwd_rel_l2": 0.00046850150101818144,
+   "dq_rel_l2": 0.0007319269352592528,
+   "fwd_max_abs_vs_tile128": 0.0009765625
+  },
+  {
+   "dtype": "fp16",
+   "block_q": 128,
+   "block_k": 128,
+   "fwd_rel_l2": 0.00047000442282296717,
+   "dq_rel_l2": 0.0007008718675933778,
+   "fwd_max_abs_vs_tile128": 0.0
+  },
+  {
+   "dtype": "fp16",
+   "block_q": 256,
+   "block_k": 256,
+   "fwd_rel_l2": 0.00047055614413693547,
+   "dq_rel_l2": 0.0006865475443191826,
+   "fwd_max_abs_vs_tile128": 0.00048828125
+  },
+  {
+   "dtype": "fp16",
+   "block_q": 64,
+   "block_k": 256,
+   "fwd_rel_l2": 0.00047055614413693547,
+   "dq_rel_l2": 0.0006865475443191826,
+   "fwd_max_abs_vs_tile128": 0.00048828125
+  },
+  {
+   "dtype": "fp16",
+   "block_q": 256,
+   "block_k": 64,
+   "fwd_rel_l2": 0.00046850150101818144,
+   "dq_rel_l2": 0.0007319269352592528,
+   "fwd_max_abs_vs_tile128": 0.0009765625
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 32,
+   "block_k": 32,
+   "fwd_rel_l2": 2.6725714974418224e-07,
+   "dq_rel_l2": 4.4028953993802133e-07,
+   "fwd_max_abs_vs_tile128": 3.5762786865234375e-07
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 64,
+   "block_k": 64,
+   "fwd_rel_l2": 2.725766137245955e-07,
+   "dq_rel_l2": 4.423755228799564e-07,
+   "fwd_max_abs_vs_tile128": 2.980232238769531e-07
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 128,
+   "block_k": 128,
+   "fwd_rel_l2": 2.8241896643521613e-07,
+   "dq_rel_l2": 4.435755158738175e-07,
+   "fwd_max_abs_vs_tile128": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 256,
+   "block_k": 256,
+   "fwd_rel_l2": 3.003247002197895e-07,
+   "dq_rel_l2": 4.4581096858564706e-07,
+   "fwd_max_abs_vs_tile128": 3.2782554626464844e-07
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 64,
+   "block_k": 256,
+   "fwd_rel_l2": 3.003247002197895e-07,
+   "dq_rel_l2": 4.4581096858564706e-07,
+   "fwd_max_abs_vs_tile128": 3.2782554626464844e-07
+  },
+  {
+   "dtype": "fp32",
+   "block_q": 256,
+   "block_k": 64,
+   "fwd_rel_l2": 2.725766137245955e-07,
+   "dq_rel_l2": 4.423755228799564e-07,
+   "fwd_max_abs_vs_tile128": 2.980232238769531e-07
+  }
+ ],
+ "correctness": [
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0005003663245588541,
+   "fwd_max_abs": 0.0017175674438476562,
+   "dq_rel_l2": 0.0008734219591133296,
+   "dq_max_abs": 0.002287149429321289,
+   "dk_rel_l2": 0.0008739540935494006,
+   "dk_max_abs": 0.0027185678482055664,
+   "dv_rel_l2": 0.0005433243350125849,
+   "dv_max_abs": 0.0027458667755126953
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 0.0004384497588034719,
+   "fwd_max_abs": 0.001840829849243164,
+   "dq_rel_l2": 0.0006503420299850404,
+   "dq_max_abs": 0.001544952392578125,
+   "dk_rel_l2": 0.0006751794135197997,
+   "dk_max_abs": 0.0025992393493652344,
+   "dv_rel_l2": 0.0005260383477434516,
+   "dv_max_abs": 0.0026237964630126953
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 0.00024251990544144064,
+   "fwd_max_abs": 0.0009119510650634766,
+   "dq_rel_l2": 0.00045060861157253385,
+   "dq_max_abs": 0.0020160675048828125,
+   "dk_rel_l2": 0.00043997226748615503,
+   "dk_max_abs": 0.0018095970153808594,
+   "dv_rel_l2": 0.0003584275546018034,
+   "dv_max_abs": 0.002156972885131836
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 0.00024251990544144064,
+   "fwd_max_abs": 0.0009119510650634766,
+   "dq_rel_l2": 0.00045060861157253385,
+   "dq_max_abs": 0.0020160675048828125,
+   "dk_rel_l2": 0.00043997226748615503,
+   "dk_max_abs": 0.0018095970153808594,
+   "dv_rel_l2": 0.0003584275546018034,
+   "dv_max_abs": 0.002156972885131836
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 0.00020050584862474352,
+   "fwd_max_abs": 0.0009119510650634766,
+   "dq_rel_l2": 0.00028727087192237377,
+   "dq_max_abs": 0.0009543895721435547,
+   "dk_rel_l2": 0.0002885485300794244,
+   "dk_max_abs": 0.0009183883666992188,
+   "dv_rel_l2": 0.00029656480182893574,
+   "dv_max_abs": 0.0014231204986572266
+  },
+  {
+   "dtype": "fp16",
+   "L": 256,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0005240467144176364,
+   "fwd_max_abs": 0.001825094223022461,
+   "dq_rel_l2": 0.0009814006043598056,
+   "dq_max_abs": 0.003713846206665039,
+   "dk_rel_l2": 0.0009708506404422224,
+   "dk_max_abs": 0.002864241600036621,
+   "dv_rel_l2": 0.0005696543958038092,
+   "dv_max_abs": 0.0025124549865722656
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 0.000459833478089422,
+   "fwd_max_abs": 0.0012776851654052734,
+   "dq_rel_l2": 0.0006638870108872652,
+   "dq_max_abs": 0.0017876625061035156,
+   "dk_rel_l2": 0.0006946080829948187,
+   "dk_max_abs": 0.0028994083404541016,
+   "dv_rel_l2": 0.0005661980831064284,
+   "dv_max_abs": 0.0026068687438964844
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002453329798299819,
+   "fwd_max_abs": 0.0009517669677734375,
+   "dq_rel_l2": 0.0004287353658583015,
+   "dq_max_abs": 0.0015377998352050781,
+   "dk_rel_l2": 0.00042779860086739063,
+   "dk_max_abs": 0.0014636516571044922,
+   "dv_rel_l2": 0.0003574175643734634,
+   "dv_max_abs": 0.0018775463104248047
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002453329798299819,
+   "fwd_max_abs": 0.0009517669677734375,
+   "dq_rel_l2": 0.0004287353658583015,
+   "dq_max_abs": 0.0015377998352050781,
+   "dk_rel_l2": 0.00042779860086739063,
+   "dk_max_abs": 0.0014636516571044922,
+   "dv_rel_l2": 0.0003574175643734634,
+   "dv_max_abs": 0.0018775463104248047
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002003654808504507,
+   "fwd_max_abs": 0.0009517669677734375,
+   "dq_rel_l2": 0.00029441024526022375,
+   "dq_max_abs": 0.0015377998352050781,
+   "dk_rel_l2": 0.000292106851702556,
+   "dk_max_abs": 0.0011403560638427734,
+   "dv_rel_l2": 0.0002961842983495444,
+   "dv_max_abs": 0.0019953250885009766
+  },
+  {
+   "dtype": "fp16",
+   "L": 512,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0005438624648377299,
+   "fwd_max_abs": 0.0015816688537597656,
+   "dq_rel_l2": 0.0010710919741541147,
+   "dq_max_abs": 0.0029050111770629883,
+   "dk_rel_l2": 0.001065813354216516,
+   "dk_max_abs": 0.0033000707626342773,
+   "dv_rel_l2": 0.0005839797086082399,
+   "dv_max_abs": 0.0023927688598632812
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 0.00047000442282296717,
+   "fwd_max_abs": 0.0015306472778320312,
+   "dq_rel_l2": 0.0007008718675933778,
+   "dq_max_abs": 0.0014789104461669922,
+   "dk_rel_l2": 0.0007298591081053019,
+   "dk_max_abs": 0.002474546432495117,
+   "dv_rel_l2": 0.0005871975445188582,
+   "dv_max_abs": 0.0023927688598632812
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 0.00024739521904848516,
+   "fwd_max_abs": 0.0010848045349121094,
+   "dq_rel_l2": 0.00042888373718596995,
+   "dq_max_abs": 0.0012881392613053322,
+   "dk_rel_l2": 0.00042264352669008076,
+   "dk_max_abs": 0.001782253384590149,
+   "dv_rel_l2": 0.00035081186797469854,
+   "dv_max_abs": 0.0020842552185058594
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 0.00024739521904848516,
+   "fwd_max_abs": 0.0010848045349121094,
+   "dq_rel_l2": 0.00042888024472631514,
+   "dq_max_abs": 0.0012881392613053322,
+   "dk_rel_l2": 0.00042264352669008076,
+   "dk_max_abs": 0.001782253384590149,
+   "dv_rel_l2": 0.00035081186797469854,
+   "dv_max_abs": 0.0020842552185058594
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 0.00020022474927827716,
+   "fwd_max_abs": 0.0008683204650878906,
+   "dq_rel_l2": 0.0002924541768152267,
+   "dq_max_abs": 0.0007641315460205078,
+   "dk_rel_l2": 0.0002922195999417454,
+   "dk_max_abs": 0.0007781982421875,
+   "dv_rel_l2": 0.0002915175282396376,
+   "dv_max_abs": 0.0018219947814941406
+  },
+  {
+   "dtype": "fp16",
+   "L": 1024,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0005641957395710051,
+   "fwd_max_abs": 0.001676797866821289,
+   "dq_rel_l2": 0.0013667115708813071,
+   "dq_max_abs": 0.0024957656860351562,
+   "dk_rel_l2": 0.0013300555292516947,
+   "dk_max_abs": 0.0028753280639648438,
+   "dv_rel_l2": 0.0006048326031304896,
+   "dv_max_abs": 0.0028281211853027344
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 0.00048127214540727437,
+   "fwd_max_abs": 0.0016252994537353516,
+   "dq_rel_l2": 0.0007396212895400822,
+   "dq_max_abs": 0.001337885856628418,
+   "dk_rel_l2": 0.0007658220129087567,
+   "dk_max_abs": 0.0018550753593444824,
+   "dv_rel_l2": 0.0006210182327777147,
+   "dv_max_abs": 0.0031232833862304688
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002518864639569074,
+   "fwd_max_abs": 0.0009043216705322266,
+   "dq_rel_l2": 0.0004345090128481388,
+   "dq_max_abs": 0.0013079643249511719,
+   "dk_rel_l2": 0.0004295623512007296,
+   "dk_max_abs": 0.0014437437057495117,
+   "dv_rel_l2": 0.00035609895712696016,
+   "dv_max_abs": 0.0026416778564453125
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002518864639569074,
+   "fwd_max_abs": 0.0009043216705322266,
+   "dq_rel_l2": 0.0004345103516243398,
+   "dq_max_abs": 0.0013079643249511719,
+   "dk_rel_l2": 0.0004295623512007296,
+   "dk_max_abs": 0.0014437437057495117,
+   "dv_rel_l2": 0.00035609895712696016,
+   "dv_max_abs": 0.0026416778564453125
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 0.00020150789350736886,
+   "fwd_max_abs": 0.0009043216705322266,
+   "dq_rel_l2": 0.00029419176280498505,
+   "dq_max_abs": 0.0010993480682373047,
+   "dk_rel_l2": 0.0002940081467386335,
+   "dk_max_abs": 0.0010001659393310547,
+   "dv_rel_l2": 0.00029409208218567073,
+   "dv_max_abs": 0.0022559165954589844
+  },
+  {
+   "dtype": "fp16",
+   "L": 2048,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0005760072381235659,
+   "fwd_max_abs": 0.00291597843170166,
+   "dq_rel_l2": 0.002516624517738819,
+   "dq_max_abs": 0.004577932879328728,
+   "dk_rel_l2": 0.0023652261588722467,
+   "dk_max_abs": 0.00338363042101264,
+   "dv_rel_l2": 0.0006231985753402114,
+   "dv_max_abs": 0.0030684471130371094
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 0.0004895605379715562,
+   "fwd_max_abs": 0.0019394159317016602,
+   "dq_rel_l2": 0.0007913453155197203,
+   "dq_max_abs": 0.001972496509552002,
+   "dk_rel_l2": 0.0008142037549987435,
+   "dk_max_abs": 0.002631664276123047,
+   "dv_rel_l2": 0.0006636886391788721,
+   "dv_max_abs": 0.002821803092956543
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002559093409217894,
+   "fwd_max_abs": 0.0009236335754394531,
+   "dq_rel_l2": 0.0004311757511459291,
+   "dq_max_abs": 0.0017714500427246094,
+   "dk_rel_l2": 0.0004274836101103574,
+   "dk_max_abs": 0.0018553733825683594,
+   "dv_rel_l2": 0.00035725918132811785,
+   "dv_max_abs": 0.0020356178283691406
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 0.0002559093409217894,
+   "fwd_max_abs": 0.0009236335754394531,
+   "dq_rel_l2": 0.0004311745287850499,
+   "dq_max_abs": 0.0017714500427246094,
+   "dk_rel_l2": 0.0004274836101103574,
+   "dk_max_abs": 0.0018553733825683594,
+   "dv_rel_l2": 0.00035725918132811785,
+   "dv_max_abs": 0.0020356178283691406
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 0.00020232476526871324,
+   "fwd_max_abs": 0.0009236335754394531,
+   "dq_rel_l2": 0.0002927806053776294,
+   "dq_max_abs": 0.0007756352424621582,
+   "dk_rel_l2": 0.0002938204270321876,
+   "dk_max_abs": 0.0008385181427001953,
+   "dv_rel_l2": 0.00029438265482895076,
+   "dv_max_abs": 0.0016231536865234375
+  },
+  {
+   "dtype": "fp16",
+   "L": 4096,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "dense",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "tiled_128",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "sdpa_default",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "sdpa_efficient",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "sdpa_math",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp16",
+   "L": 8192,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0,
+   "dq_max_abs": 0.0,
+   "dk_rel_l2": 0.0,
+   "dk_max_abs": 0.0,
+   "dv_rel_l2": 0.0,
+   "dv_max_abs": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 1.8483508767985768e-07,
+   "fwd_max_abs": 5.364418029785156e-07,
+   "dq_rel_l2": 3.359542404268723e-07,
+   "dq_max_abs": 7.152557373046875e-07,
+   "dk_rel_l2": 4.311534951284557e-07,
+   "dk_max_abs": 1.9073486328125e-06,
+   "dv_rel_l2": 3.0284263630164787e-07,
+   "dv_max_abs": 2.6226043701171875e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 2.090155248879455e-07,
+   "fwd_max_abs": 6.556510925292969e-07,
+   "dq_rel_l2": 3.1827534030526294e-07,
+   "dq_max_abs": 8.344650268554688e-07,
+   "dk_rel_l2": 4.247751803632127e-07,
+   "dk_max_abs": 2.1457672119140625e-06,
+   "dv_rel_l2": 3.9566847931382654e-07,
+   "dv_max_abs": 2.86102294921875e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 2.090155248879455e-07,
+   "fwd_max_abs": 6.556510925292969e-07,
+   "dq_rel_l2": 3.1827534030526294e-07,
+   "dq_max_abs": 8.344650268554688e-07,
+   "dk_rel_l2": 4.247751803632127e-07,
+   "dk_max_abs": 2.1457672119140625e-06,
+   "dv_rel_l2": 3.9566847931382654e-07,
+   "dv_max_abs": 2.86102294921875e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 1.6824871806875308e-07,
+   "fwd_max_abs": 4.76837158203125e-07,
+   "dq_rel_l2": 3.0167484510457143e-07,
+   "dq_max_abs": 7.152557373046875e-07,
+   "dk_rel_l2": 5.258762030280195e-07,
+   "dk_max_abs": 3.0994415283203125e-06,
+   "dv_rel_l2": 2.0609739692645235e-07,
+   "dv_max_abs": 9.5367431640625e-07
+  },
+  {
+   "dtype": "fp32",
+   "L": 256,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0,
+   "dq_max_abs": 0.0,
+   "dk_rel_l2": 0.0,
+   "dk_max_abs": 0.0,
+   "dv_rel_l2": 0.0,
+   "dv_max_abs": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 2.2777571473397984e-07,
+   "fwd_max_abs": 6.556510925292969e-07,
+   "dq_rel_l2": 3.73769864836504e-07,
+   "dq_max_abs": 8.344650268554688e-07,
+   "dk_rel_l2": 5.802093028250965e-07,
+   "dk_max_abs": 3.0994415283203125e-06,
+   "dv_rel_l2": 4.789268928107049e-07,
+   "dv_max_abs": 3.5762786865234375e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 2.6885828674494405e-07,
+   "fwd_max_abs": 7.748603820800781e-07,
+   "dq_rel_l2": 3.7124809182387253e-07,
+   "dq_max_abs": 9.5367431640625e-07,
+   "dk_rel_l2": 5.637486424348026e-07,
+   "dk_max_abs": 2.86102294921875e-06,
+   "dv_rel_l2": 5.441225994218257e-07,
+   "dv_max_abs": 4.5299530029296875e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 2.6885828674494405e-07,
+   "fwd_max_abs": 7.748603820800781e-07,
+   "dq_rel_l2": 3.713613807576621e-07,
+   "dq_max_abs": 9.5367431640625e-07,
+   "dk_rel_l2": 5.637486424348026e-07,
+   "dk_max_abs": 2.86102294921875e-06,
+   "dv_rel_l2": 5.441225994218257e-07,
+   "dv_max_abs": 4.5299530029296875e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 1.824528510496748e-07,
+   "fwd_max_abs": 4.76837158203125e-07,
+   "dq_rel_l2": 3.5535143183551554e-07,
+   "dq_max_abs": 1.430511474609375e-06,
+   "dk_rel_l2": 7.338852583416156e-07,
+   "dk_max_abs": 4.291534423828125e-06,
+   "dv_rel_l2": 2.3197851817258197e-07,
+   "dv_max_abs": 9.5367431640625e-07
+  },
+  {
+   "dtype": "fp32",
+   "L": 512,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0,
+   "dq_max_abs": 0.0,
+   "dk_rel_l2": 0.0,
+   "dk_max_abs": 0.0,
+   "dv_rel_l2": 0.0,
+   "dv_max_abs": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 2.8241896643521613e-07,
+   "fwd_max_abs": 5.662441253662109e-07,
+   "dq_rel_l2": 4.435755158738175e-07,
+   "dq_max_abs": 7.152557373046875e-07,
+   "dk_rel_l2": 7.869447813391162e-07,
+   "dk_max_abs": 4.76837158203125e-06,
+   "dv_rel_l2": 7.232891903186101e-07,
+   "dv_max_abs": 5.9604644775390625e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 3.4912193314085016e-07,
+   "fwd_max_abs": 5.662441253662109e-07,
+   "dq_rel_l2": 4.7577265149811865e-07,
+   "dq_max_abs": 1.6808210148155922e-06,
+   "dk_rel_l2": 7.772553090035217e-07,
+   "dk_max_abs": 5.9604644775390625e-06,
+   "dv_rel_l2": 7.715722176726558e-07,
+   "dv_max_abs": 6.198883056640625e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 3.4912193314085016e-07,
+   "fwd_max_abs": 5.662441253662109e-07,
+   "dq_rel_l2": 4.7554362936352845e-07,
+   "dq_max_abs": 1.6808210148155922e-06,
+   "dk_rel_l2": 7.772553090035217e-07,
+   "dk_max_abs": 5.9604644775390625e-06,
+   "dv_rel_l2": 7.715722176726558e-07,
+   "dv_max_abs": 6.198883056640625e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 2.0395073363488336e-07,
+   "fwd_max_abs": 4.76837158203125e-07,
+   "dq_rel_l2": 4.539024587302265e-07,
+   "dq_max_abs": 1.2814998626708984e-06,
+   "dk_rel_l2": 1.0191077990384656e-06,
+   "dk_max_abs": 4.76837158203125e-06,
+   "dv_rel_l2": 2.642816241404944e-07,
+   "dv_max_abs": 1.1920928955078125e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 1024,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0,
+   "dq_max_abs": 0.0,
+   "dk_rel_l2": 0.0,
+   "dk_max_abs": 0.0,
+   "dv_rel_l2": 0.0,
+   "dv_max_abs": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 3.576077176603576e-07,
+   "fwd_max_abs": 7.152557373046875e-07,
+   "dq_rel_l2": 5.175603519091965e-07,
+   "dq_max_abs": 1.430511474609375e-06,
+   "dk_rel_l2": 1.0960682175209513e-06,
+   "dk_max_abs": 6.9141387939453125e-06,
+   "dv_rel_l2": 1.0268465757690137e-06,
+   "dv_max_abs": 1.1920928955078125e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 4.6116537077978137e-07,
+   "fwd_max_abs": 7.748603820800781e-07,
+   "dq_rel_l2": 5.889654630664154e-07,
+   "dq_max_abs": 1.0926336244665436e-06,
+   "dk_rel_l2": 1.0908710237345076e-06,
+   "dk_max_abs": 7.3909759521484375e-06,
+   "dv_rel_l2": 1.0639341780915856e-06,
+   "dv_max_abs": 1.0967254638671875e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 4.6116537077978137e-07,
+   "fwd_max_abs": 7.748603820800781e-07,
+   "dq_rel_l2": 5.887406473448209e-07,
+   "dq_max_abs": 1.0926336244665436e-06,
+   "dk_rel_l2": 1.0908710237345076e-06,
+   "dk_max_abs": 7.3909759521484375e-06,
+   "dv_rel_l2": 1.0639341780915856e-06,
+   "dv_max_abs": 1.0967254638671875e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 2.2408640631965682e-07,
+   "fwd_max_abs": 6.556510925292969e-07,
+   "dq_rel_l2": 5.712388428946724e-07,
+   "dq_max_abs": 1.2516975402832031e-06,
+   "dk_rel_l2": 1.476408669986995e-06,
+   "dk_max_abs": 9.894371032714844e-06,
+   "dv_rel_l2": 2.9811698709636403e-07,
+   "dv_max_abs": 1.1920928955078125e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 2048,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "dense",
+   "status": "ok",
+   "fwd_rel_l2": 0.0,
+   "fwd_max_abs": 0.0,
+   "dq_rel_l2": 0.0,
+   "dq_max_abs": 0.0,
+   "dk_rel_l2": 0.0,
+   "dk_max_abs": 0.0,
+   "dv_rel_l2": 0.0,
+   "dv_max_abs": 0.0
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "tiled_128",
+   "status": "ok",
+   "fwd_rel_l2": 4.657920271711191e-07,
+   "fwd_max_abs": 7.748603820800781e-07,
+   "dq_rel_l2": 6.256181563912833e-07,
+   "dq_max_abs": 8.642673492431641e-07,
+   "dk_rel_l2": 1.5320262036766508e-06,
+   "dk_max_abs": 9.775161743164062e-06,
+   "dv_rel_l2": 1.4940990240575047e-06,
+   "dv_max_abs": 1.33514404296875e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "sdpa_default",
+   "status": "ok",
+   "fwd_rel_l2": 6.214735321918852e-07,
+   "fwd_max_abs": 7.897615432739258e-07,
+   "dq_rel_l2": 7.489346671718522e-07,
+   "dq_max_abs": 1.1026859283447266e-06,
+   "dk_rel_l2": 1.5335316447817604e-06,
+   "dk_max_abs": 1.049041748046875e-05,
+   "dv_rel_l2": 1.5291591353161493e-06,
+   "dv_max_abs": 1.239776611328125e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "sdpa_efficient",
+   "status": "ok",
+   "fwd_rel_l2": 6.214735321918852e-07,
+   "fwd_max_abs": 7.897615432739258e-07,
+   "dq_rel_l2": 7.489510380764841e-07,
+   "dq_max_abs": 1.1026859283447266e-06,
+   "dk_rel_l2": 1.5335316447817604e-06,
+   "dk_max_abs": 1.049041748046875e-05,
+   "dv_rel_l2": 1.5291591353161493e-06,
+   "dv_max_abs": 1.239776611328125e-05
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "sdpa_math",
+   "status": "ok",
+   "fwd_rel_l2": 2.4577718704676954e-07,
+   "fwd_max_abs": 5.364418029785156e-07,
+   "dq_rel_l2": 7.377959150289826e-07,
+   "dq_max_abs": 1.430511474609375e-06,
+   "dk_rel_l2": 2.081323145830538e-06,
+   "dk_max_abs": 1.0132789611816406e-05,
+   "dv_rel_l2": 3.4031270956802473e-07,
+   "dv_max_abs": 1.6689300537109375e-06
+  },
+  {
+   "dtype": "fp32",
+   "L": 4096,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "dense",
+   "status": "OOM"
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "tiled_128",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "sdpa_default",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "sdpa_flash",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "sdpa_efficient",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "sdpa_math",
+   "status": "ok"
+  },
+  {
+   "dtype": "fp32",
+   "L": 8192,
+   "method": "sdpa_cudnn",
+   "status": "unsupported/error: No available kernel. Aborting execution."
+  }
+ ]
+}

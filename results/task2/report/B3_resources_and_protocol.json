@@ -1,0 +1,78 @@
+{
+ "intervention": "b3_curriculum_window_K16",
+ "n_params": 461312,
+ "baseline_n_params": 461312,
+ "curriculum": {
+  "near_only_until": 1500,
+  "mixed_by": 3000
+ },
+ "realised_reachable_query_fraction_per_phase": {
+  "phase1_near_only": 1.0,
+  "ramp": 0.6056941105769231,
+  "phase3_mixed": 0.20759465144230768
+ },
+ "extra_persistent_state_bytes_per_layer": 0,
+ "spec": [
+  [
+   "window",
+   4
+  ]
+ ],
+ "seeds": [
+  6304,
+  6305,
+  6306
+ ],
+ "final_dev_acc_by_seed": {
+  "6304": {
+   "step": 4500,
+   "dev_near_acc": 1.0,
+   "dev_near_loss": 0.0023640887811779976,
+   "dev_far_acc": 0.01513671875,
+   "dev_far_loss": 4.164621829986572,
+   "dev_mixed_acc": 0.48876953125,
+   "dev_mixed_loss": 2.154571533203125
+  },
+  "6305": {
+   "step": 4500,
+   "dev_near_acc": 1.0,
+   "dev_near_loss": 0.0019381847232580185,
+   "dev_far_acc": 0.015380859375,
+   "dev_far_loss": 4.161933898925781,
+   "dev_mixed_acc": 0.49169921875,
+   "dev_mixed_loss": 2.1504087448120117
+  },
+  "6306": {
+   "step": 4500,
+   "dev_near_acc": 1.0,
+   "dev_near_loss": 0.0019500209018588066,
+   "dev_far_acc": 0.01611328125,
+   "dev_far_loss": 4.162050724029541,
+   "dev_mixed_acc": 0.491943359375,
+   "dev_mixed_loss": 2.1521642208099365
+  }
+ },
+ "prediction_and_spec_as_run": {
+  "prediction_text": "PREDICTION: This will give far better performance as compared to the baseline.",
+  "spec": {
+   "name": "b3_curriculum_window_K16",
+   "description": "B3 = training curriculum on the sliding-window (W=64) model at K=16. Architecture, parameters, optimizer and the 4,500-update budget are identical to the baseline window_K16_mixed; only the training data schedule changes.",
+   "K": 16,
+   "regime": "mixed",
+   "spec": [
+    [
+     "window",
+     4
+    ]
+   ],
+   "feat_dim": null,
+   "curriculum": {
+    "near_only_until": 1500,
+    "mixed_by": 3000
+   },
+   "curriculum_description": "updates 1-1500: every example is near-only (all K=16 queries within the window's reach); updates 1501-3000: the fraction of mixed-regime examples ramps linearly from 0 to 1; updates 3001-4500: 100% mixed examples (the baseline's training distribution and the evaluation distribution).",
+   "extra_persistent_state": "none (no added parameters, no extra state; the window model's state is its 64-token K/V buffer)",
+   "selection_rule": "none: one pre-specified schedule, no hyper-parameter search; dev accuracy is logged at the standard checkpoints for monitoring only and is not used to choose among alternatives"
+  }
+ }
+}

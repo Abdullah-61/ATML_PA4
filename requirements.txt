@@ -1,0 +1,11 @@
+# Environment used for every reported result: Kaggle script kernel, 1x Tesla T4, torch 2.11.0+cu130, Python 3.13
+torch>=2.5          # recorded versions are in results/*/meta.json
+transformers==4.57.1
+huggingface_hub==0.36.2
+datasets==3.6.0     # Task 1 (HellaSwag loading script); Task 3 also works with datasets>=3,<5
+accelerate
+numpy
+scipy
+pandas
+matplotlib
+tabulate

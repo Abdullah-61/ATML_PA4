@@ -1,0 +1,132 @@
+{
+ "original": [
+  {
+   "model": "target",
+   "cache_len": 64,
+   "n_tokens": 1,
+   "ms_median": 37.604804499096645,
+   "ms_mean": 37.746281500100544,
+   "ms_std": 0.45641262781361647
+  },
+  {
+   "model": "target",
+   "cache_len": 64,
+   "n_tokens": 3,
+   "ms_median": 36.233119999451446,
+   "ms_mean": 37.432583833287936,
+   "ms_std": 3.997513010727451
+  },
+  {
+   "model": "target",
+   "cache_len": 64,
+   "n_tokens": 5,
+   "ms_median": 36.20935750041099,
+   "ms_mean": 36.22860600025888,
+   "ms_std": 0.41067506262114106
+  },
+  {
+   "model": "draft",
+   "cache_len": 64,
+   "n_tokens": 1,
+   "ms_median": 31.604271000105655,
+   "ms_mean": 31.72632009991503,
+   "ms_std": 0.43199436406947456
+  },
+  {
+   "model": "target",
+   "cache_len": 256,
+   "n_tokens": 1,
+   "ms_median": 36.96785149986681,
+   "ms_mean": 37.0678297997074,
+   "ms_std": 0.6208825559265506
+  },
+  {
+   "model": "target",
+   "cache_len": 256,
+   "n_tokens": 3,
+   "ms_median": 35.445457500827615,
+   "ms_mean": 35.61339923338286,
+   "ms_std": 0.5264660716766393
+  },
+  {
+   "model": "target",
+   "cache_len": 256,
+   "n_tokens": 5,
+   "ms_median": 36.009344999911264,
+   "ms_mean": 36.08343580011327,
+   "ms_std": 0.8698483301225707
+  },
+  {
+   "model": "draft",
+   "cache_len": 256,
+   "n_tokens": 1,
+   "ms_median": 31.589656000505784,
+   "ms_mean": 31.809602433349937,
+   "ms_std": 0.7077645363528781
+  },
+  {
+   "model": "target",
+   "cache_len": 512,
+   "n_tokens": 1,
+   "ms_median": 37.521297999774106,
+   "ms_mean": 37.70993410016672,
+   "ms_std": 0.5291075875266156
+  },
+  {
+   "model": "target",
+   "cache_len": 512,
+   "n_tokens": 3,
+   "ms_median": 36.24621200015099,
+   "ms_mean": 37.11772126662254,
+   "ms_std": 3.0199875431480057
+  },
+  {
+   "model": "target",
+   "cache_len": 512,
+   "n_tokens": 5,
+   "ms_median": 36.20657549981843,
+   "ms_mean": 36.18630753323183,
+   "ms_std": 0.6823191297169665
+  },
+  {
+   "model": "draft",
+   "cache_len": 512,
+   "n_tokens": 1,
+   "ms_median": 31.87999249985296,
+   "ms_mean": 31.829621599899838,
+   "ms_std": 0.5752770785832128
+  },
+  {
+   "model": "target",
+   "cache_len": 1024,
+   "n_tokens": 1,
+   "ms_median": 37.68019099970843,
+   "ms_mean": 37.881068366671876,
+   "ms_std": 0.593256724659398
+  },
+  {
+   "model": "target",
+   "cache_len": 1024,
+   "n_tokens": 3,
+   "ms_median": 36.338416999569745,
+   "ms_mean": 36.46967446663135,
+   "ms_std": 0.6799616059674921
+  },
+  {
+   "model": "target",
+   "cache_len": 1024,
+   "n_tokens": 5,
+   "ms_median": 36.374891999912506,
+   "ms_mean": 37.265406400001666,
+   "ms_std": 1.9356970951943064
+  },
+  {
+   "model": "draft",
+   "cache_len": 1024,
+   "n_tokens": 1,
+   "ms_median": 31.389215000672266,
+   "ms_mean": 31.788245099960477,
+   "ms_std": 1.1039176107859656
+  }
+ ]
+}

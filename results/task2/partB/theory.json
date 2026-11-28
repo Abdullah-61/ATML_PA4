@@ -1,0 +1,68 @@
+{
+ "T": 256,
+ "pair_counts_per_head": {
+  "dense": 32896,
+  "window": 14368,
+  "dilated": 8320
+ },
+ "states": {
+  "dense": {
+   "kv_cache_bytes": 262144,
+   "linear_state_bytes": 0,
+   "attended_pairs_per_head": {
+    "dense": 32896
+   },
+   "per_head_kind": [
+    "dense",
+    "dense",
+    "dense",
+    "dense"
+   ],
+   "total_state_bytes": 262144
+  },
+  "window": {
+   "kv_cache_bytes": 65536,
+   "linear_state_bytes": 0,
+   "attended_pairs_per_head": {
+    "window": 14368
+   },
+   "per_head_kind": [
+    "window",
+    "window",
+    "window",
+    "window"
+   ],
+   "total_state_bytes": 65536
+  },
+  "linear": {
+   "kv_cache_bytes": 0,
+   "linear_state_bytes": 16896,
+   "attended_pairs_per_head": {
+    "linear": 32896
+   },
+   "per_head_kind": [
+    "linear",
+    "linear",
+    "linear",
+    "linear"
+   ],
+   "total_state_bytes": 16896
+  },
+  "dilated": {
+   "kv_cache_bytes": 162304,
+   "linear_state_bytes": 0,
+   "attended_pairs_per_head": {
+    "window": 14368,
+    "dilated": 8320
+   },
+   "per_head_kind": [
+    "window",
+    "window",
+    "dilated",
+    "dilated"
+   ],
+   "total_state_bytes": 162304
+  }
+ },
+ "receptive_field_window_2layers": 126
+}

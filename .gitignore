@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+*.pth
+*.safetensors
+data/
+atml-pa4-datasets/

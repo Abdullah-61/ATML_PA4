@@ -1,0 +1,21 @@
+{
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "lengths": [
+  256,
+  512,
+  1024,
+  2048,
+  4096,
+  8192
+ ],
+ "reps": 10,
+ "warmup": 3,
+ "gpu": "Tesla T4",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "reference": "dense FP32 on dtype-rounded inputs",
+ "seed": 6304,
+ "notes": "tiled backward = autograd through the Python loop (stores per-tile intermediates); not a fused kernel"
+}

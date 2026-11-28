@@ -1,0 +1,319 @@
+20:32:06 == B dense_K4_mixed seed 6304
+20:32:19     dense_K4_mixed s6304 u=500 train_loss=1.9938 dev_mixed_acc=0.246 near=0.252 far=0.251
+20:32:25     dense_K4_mixed s6304 u=1000 train_loss=0.0187 dev_mixed_acc=0.997 near=1.000 far=0.999
+20:32:32     dense_K4_mixed s6304 u=1500 train_loss=0.0037 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:32:38     dense_K4_mixed s6304 u=2000 train_loss=0.0015 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:32:50     dense_K4_mixed s6304 u=3000 train_loss=0.0008 dev_mixed_acc=1.000 near=1.000 far=0.999
+20:33:09     dense_K4_mixed s6304 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:33:11    -> dense_K4_mixed s6304: test mixed acc @K4 = 1.000  near=1.000 far=1.000
+20:33:11 == B dilated_K4_mixed seed 6304
+20:33:19     dilated_K4_mixed s6304 u=500 train_loss=3.5349 dev_mixed_acc=0.209 near=0.249 far=0.234
+20:33:27     dilated_K4_mixed s6304 u=1000 train_loss=2.1762 dev_mixed_acc=0.243 near=0.238 far=0.261
+20:33:35     dilated_K4_mixed s6304 u=1500 train_loss=1.8802 dev_mixed_acc=0.271 near=0.264 far=0.267
+20:33:44     dilated_K4_mixed s6304 u=2000 train_loss=1.7483 dev_mixed_acc=0.258 near=0.261 far=0.269
+20:34:00     dilated_K4_mixed s6304 u=3000 train_loss=1.6013 dev_mixed_acc=0.273 near=0.285 far=0.291
+20:34:24     dilated_K4_mixed s6304 u=4500 train_loss=1.4763 dev_mixed_acc=0.336 near=0.345 far=0.301
+20:34:25    -> dilated_K4_mixed s6304: test mixed acc @K4 = 0.315  near=0.347 far=0.308
+20:34:25 == B linear_K4_mixed seed 6304
+20:34:34     linear_K4_mixed s6304 u=500 train_loss=2.7728 dev_mixed_acc=0.242 near=0.245 far=0.258
+20:34:42     linear_K4_mixed s6304 u=1000 train_loss=1.6090 dev_mixed_acc=0.234 near=0.258 far=0.266
+20:34:50     linear_K4_mixed s6304 u=1500 train_loss=1.5148 dev_mixed_acc=0.258 near=0.257 far=0.265
+20:34:59     linear_K4_mixed s6304 u=2000 train_loss=0.7156 dev_mixed_acc=0.757 near=0.751 far=0.737
+20:35:16     linear_K4_mixed s6304 u=3000 train_loss=0.0375 dev_mixed_acc=0.981 near=0.987 far=0.980
+20:35:41     linear_K4_mixed s6304 u=4500 train_loss=0.0152 dev_mixed_acc=0.992 near=0.995 far=0.993
+20:35:42    -> linear_K4_mixed s6304: test mixed acc @K4 = 0.996  near=0.994 far=0.993
+20:36:03 == B window_K4_near seed 6304
+20:36:10     window_K4_near s6304 u=500 train_loss=1.5889 dev_mixed_acc=0.143 near=0.586 far=0.011
+20:36:18     window_K4_near s6304 u=1000 train_loss=0.0055 dev_mixed_acc=0.264 near=1.000 far=0.017
+20:36:26     window_K4_near s6304 u=1500 train_loss=0.0022 dev_mixed_acc=0.269 near=1.000 far=0.018
+20:36:33     window_K4_near s6304 u=2000 train_loss=0.0010 dev_mixed_acc=0.264 near=1.000 far=0.018
+20:36:49     window_K4_near s6304 u=3000 train_loss=0.0006 dev_mixed_acc=0.264 near=1.000 far=0.019
+20:37:12     window_K4_near s6304 u=4500 train_loss=0.0003 dev_mixed_acc=0.265 near=1.000 far=0.021
+20:37:13    -> window_K4_near s6304: test mixed acc @K4 = 0.260  near=1.000 far=0.017
+20:38:14 == B dense_K8_mixed seed 6304
+20:38:20     dense_K8_mixed s6304 u=500 train_loss=3.0147 dev_mixed_acc=0.118 near=0.128 far=0.131
+20:38:27     dense_K8_mixed s6304 u=1000 train_loss=2.3879 dev_mixed_acc=0.231 near=0.217 far=0.234
+20:38:33     dense_K8_mixed s6304 u=1500 train_loss=0.0043 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:38:40     dense_K8_mixed s6304 u=2000 train_loss=0.0016 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:38:53     dense_K8_mixed s6304 u=3000 train_loss=0.0006 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:39:14     dense_K8_mixed s6304 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:39:16    -> dense_K8_mixed s6304: test mixed acc @K8 = 1.000  near=1.000 far=1.000
+20:39:16 == B linear_K8_mixed seed 6304
+20:39:25     linear_K8_mixed s6304 u=500 train_loss=4.1653 dev_mixed_acc=0.015 near=0.013 far=0.016
+20:39:33     linear_K8_mixed s6304 u=1000 train_loss=2.5651 dev_mixed_acc=0.129 near=0.125 far=0.124
+20:39:41     linear_K8_mixed s6304 u=1500 train_loss=2.3198 dev_mixed_acc=0.133 near=0.126 far=0.138
+20:39:50     linear_K8_mixed s6304 u=2000 train_loss=2.2210 dev_mixed_acc=0.131 near=0.124 far=0.137
+20:40:07     linear_K8_mixed s6304 u=3000 train_loss=0.1044 dev_mixed_acc=0.975 near=0.969 far=0.972
+20:40:32     linear_K8_mixed s6304 u=4500 train_loss=0.0166 dev_mixed_acc=0.997 near=0.996 far=0.997
+20:40:34    -> linear_K8_mixed s6304: test mixed acc @K8 = 0.996  near=0.996 far=0.998
+20:41:03 == B window_K8_near seed 6304
+20:41:11     window_K8_near s6304 u=500 train_loss=2.7482 dev_mixed_acc=0.042 near=0.144 far=0.015
+20:41:18     window_K8_near s6304 u=1000 train_loss=0.0047 dev_mixed_acc=0.240 near=1.000 far=0.021
+20:41:26     window_K8_near s6304 u=1500 train_loss=0.0016 dev_mixed_acc=0.240 near=1.000 far=0.018
+20:41:34     window_K8_near s6304 u=2000 train_loss=0.0009 dev_mixed_acc=0.238 near=1.000 far=0.018
+20:41:49     window_K8_near s6304 u=3000 train_loss=0.0005 dev_mixed_acc=0.238 near=1.000 far=0.017
+20:42:12     window_K8_near s6304 u=4500 train_loss=0.0002 dev_mixed_acc=0.237 near=1.000 far=0.018
+20:42:13    -> window_K8_near s6304: test mixed acc @K8 = 0.243  near=1.000 far=0.016
+20:43:56 == B dense_K16_mixed seed 6304
+20:44:02     dense_K16_mixed s6304 u=500 train_loss=3.8587 dev_mixed_acc=0.060 near=0.062 far=0.060
+20:44:09     dense_K16_mixed s6304 u=1000 train_loss=3.4721 dev_mixed_acc=0.058 near=0.067 far=0.059
+20:44:15     dense_K16_mixed s6304 u=1500 train_loss=0.0195 dev_mixed_acc=0.999 near=0.999 far=1.000
+20:44:22     dense_K16_mixed s6304 u=2000 train_loss=0.0032 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:44:35     dense_K16_mixed s6304 u=3000 train_loss=0.0008 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:44:55     dense_K16_mixed s6304 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:44:58    -> dense_K16_mixed s6304: test mixed acc @K16 = 1.000  near=1.000 far=1.000
+20:44:58 == B dilated_K16_mixed seed 6304
+20:45:06     dilated_K16_mixed s6304 u=500 train_loss=4.1652 dev_mixed_acc=0.014 near=0.021 far=0.019
+20:45:14     dilated_K16_mixed s6304 u=1000 train_loss=3.9241 dev_mixed_acc=0.063 near=0.070 far=0.063
+20:45:23     dilated_K16_mixed s6304 u=1500 train_loss=3.7485 dev_mixed_acc=0.064 near=0.065 far=0.061
+20:45:31     dilated_K16_mixed s6304 u=2000 train_loss=3.5750 dev_mixed_acc=0.060 near=0.066 far=0.067
+20:45:48     dilated_K16_mixed s6304 u=3000 train_loss=3.3701 dev_mixed_acc=0.062 near=0.068 far=0.062
+20:46:13     dilated_K16_mixed s6304 u=4500 train_loss=3.2168 dev_mixed_acc=0.065 near=0.063 far=0.061
+20:46:15    -> dilated_K16_mixed s6304: test mixed acc @K16 = 0.064  near=0.065 far=0.063
+20:46:15 == B linear_K16_mixed seed 6304
+20:46:23     linear_K16_mixed s6304 u=500 train_loss=4.1658 dev_mixed_acc=0.013 near=0.018 far=0.015
+20:46:32     linear_K16_mixed s6304 u=1000 train_loss=3.5303 dev_mixed_acc=0.068 near=0.063 far=0.060
+20:46:41     linear_K16_mixed s6304 u=1500 train_loss=3.1132 dev_mixed_acc=0.064 near=0.063 far=0.063
+20:46:49     linear_K16_mixed s6304 u=2000 train_loss=2.9443 dev_mixed_acc=0.062 near=0.064 far=0.064
+20:47:06     linear_K16_mixed s6304 u=3000 train_loss=2.8351 dev_mixed_acc=0.067 near=0.068 far=0.065
+20:47:32     linear_K16_mixed s6304 u=4500 train_loss=0.6501 dev_mixed_acc=0.830 near=0.805 far=0.832
+20:47:34    -> linear_K16_mixed s6304: test mixed acc @K16 = 0.822  near=0.818 far=0.826
+20:47:34 == B window_K16_mixed seed 6304
+20:47:42     window_K16_mixed s6304 u=500 train_loss=4.1664 dev_mixed_acc=0.013 near=0.017 far=0.015
+20:47:50     window_K16_mixed s6304 u=1000 train_loss=4.1432 dev_mixed_acc=0.038 near=0.068 far=0.018
+20:47:58     window_K16_mixed s6304 u=1500 train_loss=4.0456 dev_mixed_acc=0.039 near=0.072 far=0.018
+20:48:06     window_K16_mixed s6304 u=2000 train_loss=3.9843 dev_mixed_acc=0.042 near=0.072 far=0.012
+20:48:23     window_K16_mixed s6304 u=3000 train_loss=3.9234 dev_mixed_acc=0.040 near=0.072 far=0.014
+20:48:47     window_K16_mixed s6304 u=4500 train_loss=3.8745 dev_mixed_acc=0.038 near=0.069 far=0.015
+20:48:48    -> window_K16_mixed s6304: test mixed acc @K16 = 0.043  near=0.070 far=0.014
+20:49:31 == B dense_K16_near seed 6304
+20:49:38     dense_K16_near s6304 u=500 train_loss=3.5505 dev_mixed_acc=0.067 near=0.084 far=0.063
+20:49:44     dense_K16_near s6304 u=1000 train_loss=0.0093 dev_mixed_acc=0.998 near=1.000 far=0.996
+20:49:51     dense_K16_near s6304 u=1500 train_loss=0.0022 dev_mixed_acc=1.000 near=1.000 far=0.999
+20:49:58     dense_K16_near s6304 u=2000 train_loss=0.0009 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:50:11     dense_K16_near s6304 u=3000 train_loss=0.0005 dev_mixed_acc=0.999 near=1.000 far=0.998
+20:50:31     dense_K16_near s6304 u=4500 train_loss=0.0003 dev_mixed_acc=0.999 near=1.000 far=1.000
+20:50:33    -> dense_K16_near s6304: test mixed acc @K16 = 0.999  near=1.000 far=0.999
+20:50:33 == B window_K16_near seed 6304
+20:50:41     window_K16_near s6304 u=500 train_loss=3.3886 dev_mixed_acc=0.031 near=0.088 far=0.016
+20:50:49     window_K16_near s6304 u=1000 train_loss=0.0057 dev_mixed_acc=0.225 near=1.000 far=0.016
+20:50:57     window_K16_near s6304 u=1500 train_loss=0.0020 dev_mixed_acc=0.226 near=1.000 far=0.014
+20:51:04     window_K16_near s6304 u=2000 train_loss=0.0013 dev_mixed_acc=0.226 near=1.000 far=0.016
+20:51:20     window_K16_near s6304 u=3000 train_loss=0.0003 dev_mixed_acc=0.229 near=1.000 far=0.017
+20:51:43     window_K16_near s6304 u=4500 train_loss=0.0002 dev_mixed_acc=0.228 near=1.000 far=0.017
+20:51:45    -> window_K16_near s6304: test mixed acc @K16 = 0.224  near=1.000 far=0.016
+20:52:21 == B dense_K4_mixed seed 6305
+20:52:28     dense_K4_mixed s6305 u=500 train_loss=1.9689 dev_mixed_acc=0.262 near=0.256 far=0.259
+20:52:35     dense_K4_mixed s6305 u=1000 train_loss=0.0720 dev_mixed_acc=0.992 near=0.988 far=0.999
+20:52:41     dense_K4_mixed s6305 u=1500 train_loss=0.0054 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:52:48     dense_K4_mixed s6305 u=2000 train_loss=0.0016 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:53:02     dense_K4_mixed s6305 u=3000 train_loss=0.0010 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:53:22     dense_K4_mixed s6305 u=4500 train_loss=0.0004 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:53:25    -> dense_K4_mixed s6305: test mixed acc @K4 = 1.000  near=1.000 far=1.000
+20:53:25 == B dilated_K4_mixed seed 6305
+20:53:33     dilated_K4_mixed s6305 u=500 train_loss=3.5899 dev_mixed_acc=0.235 near=0.237 far=0.223
+20:53:41     dilated_K4_mixed s6305 u=1000 train_loss=2.1959 dev_mixed_acc=0.239 near=0.255 far=0.261
+20:53:50     dilated_K4_mixed s6305 u=1500 train_loss=1.8950 dev_mixed_acc=0.245 near=0.258 far=0.258
+20:53:58     dilated_K4_mixed s6305 u=2000 train_loss=1.7651 dev_mixed_acc=0.262 near=0.272 far=0.269
+20:54:15     dilated_K4_mixed s6305 u=3000 train_loss=1.5921 dev_mixed_acc=0.247 near=0.268 far=0.274
+20:54:40     dilated_K4_mixed s6305 u=4500 train_loss=1.4805 dev_mixed_acc=0.298 near=0.322 far=0.315
+20:54:42    -> dilated_K4_mixed s6305: test mixed acc @K4 = 0.308  near=0.317 far=0.306
+20:54:42 == B linear_K4_mixed seed 6305
+20:54:50     linear_K4_mixed s6305 u=500 train_loss=2.6029 dev_mixed_acc=0.256 near=0.253 far=0.241
+20:54:59     linear_K4_mixed s6305 u=1000 train_loss=1.6196 dev_mixed_acc=0.245 near=0.254 far=0.255
+20:55:08     linear_K4_mixed s6305 u=1500 train_loss=1.5247 dev_mixed_acc=0.244 near=0.264 far=0.265
+20:55:16     linear_K4_mixed s6305 u=2000 train_loss=0.6783 dev_mixed_acc=0.742 near=0.749 far=0.754
+20:55:34     linear_K4_mixed s6305 u=3000 train_loss=0.0663 dev_mixed_acc=0.975 near=0.969 far=0.961
+20:55:59     linear_K4_mixed s6305 u=4500 train_loss=0.0326 dev_mixed_acc=0.989 near=0.981 far=0.981
+20:56:01    -> linear_K4_mixed s6305: test mixed acc @K4 = 0.985  near=0.987 far=0.984
+20:56:22 == B window_K4_near seed 6305
+20:56:29     window_K4_near s6305 u=500 train_loss=1.8061 dev_mixed_acc=0.080 near=0.299 far=0.008
+20:56:37     window_K4_near s6305 u=1000 train_loss=0.0077 dev_mixed_acc=0.258 near=1.000 far=0.019
+20:56:45     window_K4_near s6305 u=1500 train_loss=0.0020 dev_mixed_acc=0.259 near=1.000 far=0.017
+20:56:53     window_K4_near s6305 u=2000 train_loss=0.0010 dev_mixed_acc=0.258 near=1.000 far=0.018
+20:57:08     window_K4_near s6305 u=3000 train_loss=0.0007 dev_mixed_acc=0.259 near=1.000 far=0.021
+20:57:31     window_K4_near s6305 u=4500 train_loss=0.0003 dev_mixed_acc=0.260 near=1.000 far=0.022
+20:57:33    -> window_K4_near s6305: test mixed acc @K4 = 0.260  near=1.000 far=0.016
+20:58:33 == B dense_K8_mixed seed 6305
+20:58:40     dense_K8_mixed s6305 u=500 train_loss=2.9665 dev_mixed_acc=0.125 near=0.125 far=0.125
+20:58:46     dense_K8_mixed s6305 u=1000 train_loss=2.3565 dev_mixed_acc=0.263 near=0.262 far=0.261
+20:58:53     dense_K8_mixed s6305 u=1500 train_loss=0.0043 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:59:00     dense_K8_mixed s6305 u=2000 train_loss=0.0019 dev_mixed_acc=1.000 near=1.000 far=0.999
+20:59:13     dense_K8_mixed s6305 u=3000 train_loss=0.0007 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:59:33     dense_K8_mixed s6305 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+20:59:36    -> dense_K8_mixed s6305: test mixed acc @K8 = 1.000  near=1.000 far=1.000
+20:59:36 == B linear_K8_mixed seed 6305
+20:59:44     linear_K8_mixed s6305 u=500 train_loss=4.1641 dev_mixed_acc=0.019 near=0.016 far=0.018
+20:59:53     linear_K8_mixed s6305 u=1000 train_loss=2.4706 dev_mixed_acc=0.121 near=0.130 far=0.126
+21:00:02     linear_K8_mixed s6305 u=1500 train_loss=2.2516 dev_mixed_acc=0.126 near=0.137 far=0.117
+21:00:10     linear_K8_mixed s6305 u=2000 train_loss=2.1837 dev_mixed_acc=0.120 near=0.126 far=0.130
+21:00:27     linear_K8_mixed s6305 u=3000 train_loss=2.1461 dev_mixed_acc=0.111 near=0.134 far=0.133
+21:00:53     linear_K8_mixed s6305 u=4500 train_loss=2.1043 dev_mixed_acc=0.137 near=0.145 far=0.143
+21:00:54    -> linear_K8_mixed s6305: test mixed acc @K8 = 0.141  near=0.143 far=0.146
+21:01:23 == B window_K8_near seed 6305
+21:01:31     window_K8_near s6305 u=500 train_loss=2.6994 dev_mixed_acc=0.041 near=0.145 far=0.015
+21:01:39     window_K8_near s6305 u=1000 train_loss=0.0077 dev_mixed_acc=0.231 near=1.000 far=0.017
+21:01:46     window_K8_near s6305 u=1500 train_loss=0.0022 dev_mixed_acc=0.237 near=1.000 far=0.018
+21:01:54     window_K8_near s6305 u=2000 train_loss=0.0008 dev_mixed_acc=0.236 near=1.000 far=0.018
+21:02:09     window_K8_near s6305 u=3000 train_loss=0.0004 dev_mixed_acc=0.234 near=1.000 far=0.019
+21:02:32     window_K8_near s6305 u=4500 train_loss=0.0009 dev_mixed_acc=0.235 near=1.000 far=0.018
+21:02:34    -> window_K8_near s6305: test mixed acc @K8 = 0.246  near=1.000 far=0.018
+21:04:17 == B dense_K16_mixed seed 6305
+21:04:23     dense_K16_mixed s6305 u=500 train_loss=3.8748 dev_mixed_acc=0.061 near=0.060 far=0.061
+21:04:30     dense_K16_mixed s6305 u=1000 train_loss=3.4124 dev_mixed_acc=0.062 near=0.063 far=0.060
+21:04:37     dense_K16_mixed s6305 u=1500 train_loss=1.9082 dev_mixed_acc=0.865 near=0.854 far=0.864
+21:04:43     dense_K16_mixed s6305 u=2000 train_loss=0.0029 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:04:56     dense_K16_mixed s6305 u=3000 train_loss=0.0009 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:05:16     dense_K16_mixed s6305 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:05:19    -> dense_K16_mixed s6305: test mixed acc @K16 = 1.000  near=1.000 far=1.000
+21:05:19 == B dilated_K16_mixed seed 6305
+21:05:27     dilated_K16_mixed s6305 u=500 train_loss=4.1658 dev_mixed_acc=0.020 near=0.014 far=0.017
+21:05:35     dilated_K16_mixed s6305 u=1000 train_loss=3.9538 dev_mixed_acc=0.062 near=0.072 far=0.062
+21:05:44     dilated_K16_mixed s6305 u=1500 train_loss=3.7706 dev_mixed_acc=0.062 near=0.067 far=0.062
+21:05:52     dilated_K16_mixed s6305 u=2000 train_loss=3.6047 dev_mixed_acc=0.065 near=0.065 far=0.062
+21:06:09     dilated_K16_mixed s6305 u=3000 train_loss=3.3638 dev_mixed_acc=0.060 near=0.062 far=0.058
+21:06:34     dilated_K16_mixed s6305 u=4500 train_loss=3.2005 dev_mixed_acc=0.064 near=0.066 far=0.066
+21:06:35    -> dilated_K16_mixed s6305: test mixed acc @K16 = 0.062  near=0.066 far=0.063
+21:06:35 == B linear_K16_mixed seed 6305
+21:06:44     linear_K16_mixed s6305 u=500 train_loss=4.1656 dev_mixed_acc=0.020 near=0.014 far=0.015
+21:06:53     linear_K16_mixed s6305 u=1000 train_loss=3.4215 dev_mixed_acc=0.062 near=0.071 far=0.060
+21:07:01     linear_K16_mixed s6305 u=1500 train_loss=3.1565 dev_mixed_acc=0.059 near=0.063 far=0.066
+21:07:10     linear_K16_mixed s6305 u=2000 train_loss=2.9960 dev_mixed_acc=0.055 near=0.062 far=0.063
+21:07:27     linear_K16_mixed s6305 u=3000 train_loss=2.8425 dev_mixed_acc=0.056 near=0.064 far=0.061
+21:07:53     linear_K16_mixed s6305 u=4500 train_loss=2.6115 dev_mixed_acc=0.178 near=0.185 far=0.178
+21:07:55    -> linear_K16_mixed s6305: test mixed acc @K16 = 0.175  near=0.175 far=0.173
+21:07:55 == B window_K16_mixed seed 6305
+21:08:03     window_K16_mixed s6305 u=500 train_loss=4.1662 dev_mixed_acc=0.019 near=0.014 far=0.017
+21:08:11     window_K16_mixed s6305 u=1000 train_loss=4.1577 dev_mixed_acc=0.022 near=0.057 far=0.019
+21:08:19     window_K16_mixed s6305 u=1500 train_loss=4.0608 dev_mixed_acc=0.042 near=0.076 far=0.013
+21:08:27     window_K16_mixed s6305 u=2000 train_loss=4.0052 dev_mixed_acc=0.038 near=0.076 far=0.013
+21:08:43     window_K16_mixed s6305 u=3000 train_loss=3.9425 dev_mixed_acc=0.044 near=0.073 far=0.016
+21:09:07     window_K16_mixed s6305 u=4500 train_loss=3.8946 dev_mixed_acc=0.037 near=0.072 far=0.012
+21:09:09    -> window_K16_mixed s6305: test mixed acc @K16 = 0.041  near=0.072 far=0.014
+21:09:51 == B dense_K16_near seed 6305
+21:09:57     dense_K16_near s6305 u=500 train_loss=3.5484 dev_mixed_acc=0.058 near=0.083 far=0.060
+21:10:04     dense_K16_near s6305 u=1000 train_loss=0.0078 dev_mixed_acc=0.997 near=1.000 far=0.996
+21:10:11     dense_K16_near s6305 u=1500 train_loss=0.0026 dev_mixed_acc=0.998 near=1.000 far=0.999
+21:10:17     dense_K16_near s6305 u=2000 train_loss=0.0011 dev_mixed_acc=0.999 near=1.000 far=0.997
+21:10:31     dense_K16_near s6305 u=3000 train_loss=0.0011 dev_mixed_acc=0.999 near=1.000 far=0.998
+21:10:50     dense_K16_near s6305 u=4500 train_loss=0.0002 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:10:53    -> dense_K16_near s6305: test mixed acc @K16 = 1.000  near=1.000 far=1.000
+21:10:53 == B window_K16_near seed 6305
+21:11:01     window_K16_near s6305 u=500 train_loss=3.4016 dev_mixed_acc=0.030 near=0.086 far=0.016
+21:11:09     window_K16_near s6305 u=1000 train_loss=0.0044 dev_mixed_acc=0.229 near=1.000 far=0.016
+21:11:16     window_K16_near s6305 u=1500 train_loss=0.0013 dev_mixed_acc=0.229 near=1.000 far=0.017
+21:11:24     window_K16_near s6305 u=2000 train_loss=0.0017 dev_mixed_acc=0.228 near=0.999 far=0.017
+21:11:40     window_K16_near s6305 u=3000 train_loss=0.0004 dev_mixed_acc=0.227 near=1.000 far=0.015
+21:12:03     window_K16_near s6305 u=4500 train_loss=0.0002 dev_mixed_acc=0.227 near=1.000 far=0.016
+21:12:04    -> window_K16_near s6305: test mixed acc @K16 = 0.224  near=1.000 far=0.014
+21:12:40 == B dense_K4_mixed seed 6306
+21:12:47     dense_K4_mixed s6306 u=500 train_loss=1.9629 dev_mixed_acc=0.255 near=0.270 far=0.245
+21:12:54     dense_K4_mixed s6306 u=1000 train_loss=0.0398 dev_mixed_acc=0.993 near=0.999 far=0.997
+21:13:01     dense_K4_mixed s6306 u=1500 train_loss=0.0042 dev_mixed_acc=1.000 near=1.000 far=0.998
+21:13:07     dense_K4_mixed s6306 u=2000 train_loss=0.0022 dev_mixed_acc=1.000 near=0.999 far=0.999
+21:13:21     dense_K4_mixed s6306 u=3000 train_loss=0.0008 dev_mixed_acc=1.000 near=0.999 far=1.000
+21:13:41     dense_K4_mixed s6306 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:13:44    -> dense_K4_mixed s6306: test mixed acc @K4 = 1.000  near=1.000 far=1.000
+21:13:44 == B dilated_K4_mixed seed 6306
+21:13:52     dilated_K4_mixed s6306 u=500 train_loss=3.6994 dev_mixed_acc=0.204 near=0.235 far=0.211
+21:14:01     dilated_K4_mixed s6306 u=1000 train_loss=2.1537 dev_mixed_acc=0.263 near=0.257 far=0.271
+21:14:09     dilated_K4_mixed s6306 u=1500 train_loss=1.8983 dev_mixed_acc=0.244 near=0.255 far=0.248
+21:14:18     dilated_K4_mixed s6306 u=2000 train_loss=1.7425 dev_mixed_acc=0.262 near=0.262 far=0.272
+21:14:34     dilated_K4_mixed s6306 u=3000 train_loss=1.5762 dev_mixed_acc=0.279 near=0.274 far=0.287
+21:15:00     dilated_K4_mixed s6306 u=4500 train_loss=1.4212 dev_mixed_acc=0.349 near=0.363 far=0.335
+21:15:01    -> dilated_K4_mixed s6306: test mixed acc @K4 = 0.350  near=0.359 far=0.347
+21:15:01 == B linear_K4_mixed seed 6306
+21:15:10     linear_K4_mixed s6306 u=500 train_loss=2.6972 dev_mixed_acc=0.247 near=0.241 far=0.246
+21:15:18     linear_K4_mixed s6306 u=1000 train_loss=1.6110 dev_mixed_acc=0.252 near=0.246 far=0.274
+21:15:27     linear_K4_mixed s6306 u=1500 train_loss=1.5315 dev_mixed_acc=0.246 near=0.251 far=0.275
+21:15:36     linear_K4_mixed s6306 u=2000 train_loss=1.1471 dev_mixed_acc=0.516 near=0.521 far=0.538
+21:15:53     linear_K4_mixed s6306 u=3000 train_loss=0.0372 dev_mixed_acc=0.987 near=0.995 far=0.990
+21:16:19     linear_K4_mixed s6306 u=4500 train_loss=0.0148 dev_mixed_acc=0.996 near=0.996 far=0.996
+21:16:21    -> linear_K4_mixed s6306: test mixed acc @K4 = 0.994  near=0.994 far=0.996
+21:16:41 == B window_K4_near seed 6306
+21:16:49     window_K4_near s6306 u=500 train_loss=1.8244 dev_mixed_acc=0.100 near=0.256 far=0.009
+21:16:56     window_K4_near s6306 u=1000 train_loss=0.0071 dev_mixed_acc=0.265 near=1.000 far=0.016
+21:17:04     window_K4_near s6306 u=1500 train_loss=0.0029 dev_mixed_acc=0.266 near=1.000 far=0.013
+21:17:12     window_K4_near s6306 u=2000 train_loss=0.0040 dev_mixed_acc=0.263 near=1.000 far=0.013
+21:17:27     window_K4_near s6306 u=3000 train_loss=0.0011 dev_mixed_acc=0.261 near=0.999 far=0.016
+21:17:50     window_K4_near s6306 u=4500 train_loss=0.0003 dev_mixed_acc=0.260 near=1.000 far=0.014
+21:17:52    -> window_K4_near s6306: test mixed acc @K4 = 0.256  near=1.000 far=0.015
+21:18:52 == B dense_K8_mixed seed 6306
+21:18:59     dense_K8_mixed s6306 u=500 train_loss=2.9460 dev_mixed_acc=0.127 near=0.134 far=0.126
+21:19:05     dense_K8_mixed s6306 u=1000 train_loss=0.0496 dev_mixed_acc=0.996 near=0.997 far=0.997
+21:19:12     dense_K8_mixed s6306 u=1500 train_loss=0.0038 dev_mixed_acc=1.000 near=0.999 far=1.000
+21:19:19     dense_K8_mixed s6306 u=2000 train_loss=0.0024 dev_mixed_acc=1.000 near=1.000 far=0.999
+21:19:32     dense_K8_mixed s6306 u=3000 train_loss=0.0012 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:19:52     dense_K8_mixed s6306 u=4500 train_loss=0.0006 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:19:55    -> dense_K8_mixed s6306: test mixed acc @K8 = 1.000  near=1.000 far=1.000
+21:19:55 == B linear_K8_mixed seed 6306
+21:20:03     linear_K8_mixed s6306 u=500 train_loss=4.1648 dev_mixed_acc=0.020 near=0.018 far=0.019
+21:20:12     linear_K8_mixed s6306 u=1000 train_loss=2.4857 dev_mixed_acc=0.127 near=0.124 far=0.121
+21:20:20     linear_K8_mixed s6306 u=1500 train_loss=2.2986 dev_mixed_acc=0.125 near=0.125 far=0.121
+21:20:29     linear_K8_mixed s6306 u=2000 train_loss=2.2129 dev_mixed_acc=0.137 near=0.134 far=0.130
+21:20:46     linear_K8_mixed s6306 u=3000 train_loss=0.1951 dev_mixed_acc=0.961 near=0.950 far=0.964
+21:21:11     linear_K8_mixed s6306 u=4500 train_loss=0.0203 dev_mixed_acc=0.989 near=0.990 far=0.990
+21:21:13    -> linear_K8_mixed s6306: test mixed acc @K8 = 0.993  near=0.992 far=0.993
+21:21:42 == B window_K8_near seed 6306
+21:21:50     window_K8_near s6306 u=500 train_loss=2.7194 dev_mixed_acc=0.047 near=0.136 far=0.018
+21:21:57     window_K8_near s6306 u=1000 train_loss=0.0052 dev_mixed_acc=0.237 near=1.000 far=0.017
+21:22:05     window_K8_near s6306 u=1500 train_loss=0.0023 dev_mixed_acc=0.237 near=0.998 far=0.020
+21:22:13     window_K8_near s6306 u=2000 train_loss=0.0017 dev_mixed_acc=0.237 near=1.000 far=0.022
+21:22:28     window_K8_near s6306 u=3000 train_loss=0.0004 dev_mixed_acc=0.235 near=1.000 far=0.022
+21:22:51     window_K8_near s6306 u=4500 train_loss=0.0002 dev_mixed_acc=0.237 near=1.000 far=0.021
+21:22:52    -> window_K8_near s6306: test mixed acc @K8 = 0.242  near=1.000 far=0.015
+21:24:34 == B dense_K16_mixed seed 6306
+21:24:41     dense_K16_mixed s6306 u=500 train_loss=3.7866 dev_mixed_acc=0.063 near=0.063 far=0.062
+21:24:47     dense_K16_mixed s6306 u=1000 train_loss=3.3740 dev_mixed_acc=0.063 near=0.066 far=0.064
+21:24:54     dense_K16_mixed s6306 u=1500 train_loss=3.0611 dev_mixed_acc=0.090 near=0.100 far=0.095
+21:25:00     dense_K16_mixed s6306 u=2000 train_loss=0.0038 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:25:13     dense_K16_mixed s6306 u=3000 train_loss=0.0007 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:25:33     dense_K16_mixed s6306 u=4500 train_loss=0.0003 dev_mixed_acc=1.000 near=1.000 far=1.000
+21:25:36    -> dense_K16_mixed s6306: test mixed acc @K16 = 1.000  near=1.000 far=1.000
+21:25:36 == B dilated_K16_mixed seed 6306
+21:25:44     dilated_K16_mixed s6306 u=500 train_loss=4.1670 dev_mixed_acc=0.018 near=0.014 far=0.015
+21:25:53     dilated_K16_mixed s6306 u=1000 train_loss=3.9595 dev_mixed_acc=0.063 near=0.067 far=0.062
+21:26:01     dilated_K16_mixed s6306 u=1500 train_loss=3.7904 dev_mixed_acc=0.059 near=0.063 far=0.066
+21:26:09     dilated_K16_mixed s6306 u=2000 train_loss=3.6621 dev_mixed_acc=0.068 near=0.071 far=0.065
+21:26:26     dilated_K16_mixed s6306 u=3000 train_loss=3.4493 dev_mixed_acc=0.057 near=0.063 far=0.059
+21:26:51     dilated_K16_mixed s6306 u=4500 train_loss=3.2695 dev_mixed_acc=0.062 near=0.069 far=0.060
+21:26:53    -> dilated_K16_mixed s6306: test mixed acc @K16 = 0.062  near=0.065 far=0.063
+21:26:53 == B linear_K16_mixed seed 6306
+21:27:01     linear_K16_mixed s6306 u=500 train_loss=4.1666 dev_mixed_acc=0.018 near=0.014 far=0.015
+21:27:10     linear_K16_mixed s6306 u=1000 train_loss=3.5735 dev_mixed_acc=0.060 near=0.067 far=0.064
+21:27:19     linear_K16_mixed s6306 u=1500 train_loss=3.1311 dev_mixed_acc=0.064 near=0.069 far=0.066
+21:27:27     linear_K16_mixed s6306 u=2000 train_loss=2.9548 dev_mixed_acc=0.062 near=0.071 far=0.063
+21:27:44     linear_K16_mixed s6306 u=3000 train_loss=2.8530 dev_mixed_acc=0.066 near=0.063 far=0.067
+21:28:10     linear_K16_mixed s6306 u=4500 train_loss=1.5031 dev_mixed_acc=0.585 near=0.563 far=0.590
+21:28:12    -> linear_K16_mixed s6306: test mixed acc @K16 = 0.581  near=0.568 far=0.589
+21:28:12 == B window_K16_mixed seed 6306
+21:28:20     window_K16_mixed s6306 u=500 train_loss=4.1671 dev_mixed_acc=0.017 near=0.014 far=0.014
+21:28:28     window_K16_mixed s6306 u=1000 train_loss=4.1506 dev_mixed_acc=0.031 near=0.064 far=0.015
+21:28:36     window_K16_mixed s6306 u=1500 train_loss=4.0506 dev_mixed_acc=0.039 near=0.082 far=0.014
+21:28:44     window_K16_mixed s6306 u=2000 train_loss=3.9917 dev_mixed_acc=0.041 near=0.083 far=0.016
+21:29:00     window_K16_mixed s6306 u=3000 train_loss=3.9241 dev_mixed_acc=0.042 near=0.067 far=0.012
+21:29:25     window_K16_mixed s6306 u=4500 train_loss=3.8835 dev_mixed_acc=0.043 near=0.068 far=0.014
+21:29:26    -> window_K16_mixed s6306: test mixed acc @K16 = 0.041  near=0.070 far=0.015
+21:30:08 == B dense_K16_near seed 6306
+21:30:15     dense_K16_near s6306 u=500 train_loss=3.5352 dev_mixed_acc=0.059 near=0.078 far=0.060
+21:30:21     dense_K16_near s6306 u=1000 train_loss=0.0093 dev_mixed_acc=0.993 near=0.999 far=0.990
+21:30:28     dense_K16_near s6306 u=1500 train_loss=0.0017 dev_mixed_acc=0.997 near=1.000 far=0.997
+21:30:34     dense_K16_near s6306 u=2000 train_loss=0.0011 dev_mixed_acc=0.996 near=1.000 far=0.995
+21:30:48     dense_K16_near s6306 u=3000 train_loss=0.0004 dev_mixed_acc=0.999 near=1.000 far=0.998
+21:31:08     dense_K16_near s6306 u=4500 train_loss=0.0002 dev_mixed_acc=0.999 near=1.000 far=0.998
+21:31:10    -> dense_K16_near s6306: test mixed acc @K16 = 0.999  near=1.000 far=0.998
+21:31:10 == B window_K16_near seed 6306
+21:31:18     window_K16_near s6306 u=500 train_loss=3.3878 dev_mixed_acc=0.028 near=0.092 far=0.017
+21:31:26     window_K16_near s6306 u=1000 train_loss=0.0064 dev_mixed_acc=0.234 near=1.000 far=0.018
+21:31:34     window_K16_near s6306 u=1500 train_loss=0.0032 dev_mixed_acc=0.233 near=1.000 far=0.017
+21:31:41     window_K16_near s6306 u=2000 train_loss=0.0009 dev_mixed_acc=0.234 near=1.000 far=0.016
+21:31:57     window_K16_near s6306 u=3000 train_loss=0.0007 dev_mixed_acc=0.234 near=1.000 far=0.016
+21:32:20     window_K16_near s6306 u=4500 train_loss=0.0002 dev_mixed_acc=0.233 near=1.000 far=0.014
+21:32:22    -> window_K16_near s6306: test mixed acc @K16 = 0.225  near=1.000 far=0.016
+21:32:22 == B inference sweep
+  [B sweep] dense_sdpa done
+  [B sweep] window_dense_mask done
+  [B sweep] dilated_dense_mask done
+  [B sweep] linear_quadratic_form done
+  [B sweep] linear_recurrent_prefix done
+21:32:30 done in 3662s

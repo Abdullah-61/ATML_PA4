@@ -1,0 +1,13 @@
+ prompt  gamma  target_cache_len  draft_cache_len  seq_len  target_len_ok  draft_len_ok  rounds  n_tokens  max_key_diff_vs_fresh_target  max_key_diff_vs_fresh_draft  max_key_abs_target  max_key_abs_draft
+      0      1               117              115      118           True          True      13        24                         0.125                     0.037109              320.00            130.500
+      0      2               117              116      118           True          True       8        24                         0.125                     0.037109              320.00            130.500
+      0      4               117              116      118           True          True       8        24                         0.125                     0.037109              320.00            130.500
+      1      1               117              116      118           True          True      12        24                         0.125                     0.037109              319.75            130.375
+      1      2               117              116      118           True          True       9        24                         0.125                     0.037109              319.75            130.375
+      1      4               117              115      118           True          True       7        24                         0.125                     0.037109              320.00            130.375
+      2      1               115              114      116           True          True      14        24                         0.125                     0.037109              319.75            130.500
+      2      2               115              113      116           True          True      10        24                         0.250                     0.037109              319.75            130.500
+      2      4               115              114      116           True          True       7        24                         0.125                     0.037109              319.75            130.500
+      3      1                73               72       74           True          True      13        24                         0.125                     0.062500              320.25            130.375
+      3      2                73               72       74           True          True      12        24                         0.125                     0.062500              319.50            130.375
+      3      4                73               72       74           True          True       9        24                         0.125                     0.062500              319.50            130.375

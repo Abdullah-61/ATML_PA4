@@ -1,0 +1,12 @@
+{
+  "name": "b3_curriculum_window_K16",
+  "description": "B3 = training curriculum on the sliding-window (W=64) model at K=16. Architecture, parameters, optimizer and the 4,500-update budget are identical to the baseline window_K16_mixed; only the training data schedule changes.",
+  "K": 16,
+  "regime": "mixed",
+  "spec": [["window", 4]],
+  "feat_dim": null,
+  "curriculum": {"near_only_until": 1500, "mixed_by": 3000},
+  "curriculum_description": "updates 1-1500: every example is near-only (all K=16 queries within the window's reach); updates 1501-3000: the fraction of mixed-regime examples ramps linearly from 0 to 1; updates 3001-4500: 100% mixed examples (the baseline's training distribution and the evaluation distribution).",
+  "extra_persistent_state": "none (no added parameters, no extra state; the window model's state is its 64-token K/V buffer)",
+  "selection_rule": "none: one pre-specified schedule, no hyper-parameter search; dev accuracy is logged at the standard checkpoints for monitoring only and is not used to choose among alternatives"
+}

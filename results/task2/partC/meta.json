@@ -1,0 +1,27 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "dtype": "float16",
+ "attn": "sdpa",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4",
+ "n_cases": 180,
+ "layers": 28,
+ "hkv": 2,
+ "dh": 128,
+ "group": 64,
+ "sink": 8,
+ "recent": 64,
+ "idx_bytes": 4,
+ "max_new": 12,
+ "policies": [
+  "ref",
+  "sinkrecent",
+  "qaware",
+  "int4_tok",
+  "int4_chk",
+  "hybrid"
+ ],
+ "retention": "shared across heads/layers (one global token set)",
+ "importance": "mean attention of question suffix queries over layers/heads/queries"
+}

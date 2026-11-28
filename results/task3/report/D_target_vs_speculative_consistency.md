@@ -1,0 +1,13 @@
+        domain       metric  speculative_minus_target      ci_lo      ci_hi  n_prompts  target_mean  speculative_mean
+           all    mean_logp                  0.559046   0.449073   0.675114        120    -0.873493         -0.314446
+           all mean_entropy                 -0.274566  -0.357032  -0.205033        120     0.621645          0.347079
+           all       length                -11.720833 -17.420938  -6.253229        120   112.116667        100.395833
+          math    mean_logp                  0.742577   0.569209   0.924560         60    -1.069322         -0.326745
+          math mean_entropy                 -0.401824  -0.533343  -0.278039         60     0.732091          0.330267
+          math       length                 -5.741667 -10.450417  -1.358125         60   186.891667        181.150000
+short_familiar    mean_logp                  0.508925   0.323480   0.696788         30    -0.900983         -0.392058
+short_familiar mean_entropy                 -0.200742  -0.306693  -0.093711         30     0.657537          0.456795
+short_familiar       length                -32.183333 -45.267083 -19.350000         30    51.533333         19.350000
+ short_shifted    mean_logp                  0.242107   0.096131   0.404575         30    -0.454343         -0.212236
+ short_shifted mean_entropy                 -0.093873  -0.178778  -0.025959         30     0.364862          0.270988
+ short_shifted       length                 -3.216667 -15.635000   8.233333         30    23.150000         19.933333

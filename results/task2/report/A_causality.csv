@@ -1,0 +1,15 @@
+dtype,method,max_abs_change_past,max_abs_change_future,error
+fp16,dense,0.0,9.9051513671875,
+fp16,tiled_128,0.0,9.9129638671875,
+fp16,sdpa_default,0.0,9.9051513671875,
+fp16,sdpa_flash,,,No available kernel. Aborting execution.
+fp16,sdpa_efficient,0.0,9.9051513671875,
+fp16,sdpa_math,0.0,9.9051513671875,
+fp16,sdpa_cudnn,,,No available kernel. Aborting execution.
+fp32,dense,0.0,9.907387733459473,
+fp32,tiled_128,0.0,9.907387733459473,
+fp32,sdpa_default,0.0,9.907387733459473,
+fp32,sdpa_flash,,,No available kernel. Aborting execution.
+fp32,sdpa_efficient,0.0,9.907387733459473,
+fp32,sdpa_math,0.0,9.907388687133789,
+fp32,sdpa_cudnn,,,No available kernel. Aborting execution.

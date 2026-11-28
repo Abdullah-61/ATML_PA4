@@ -1,0 +1,105 @@
+20:31:35 == Part A
+/kaggle/code/attn_ops.py:78: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+20:31:37 [A] causality done
+20:31:38 [A] edge cases done
+20:31:40 [A] tile sweep done
+20:31:40   [A1/A2/A3 correctness] fp16 L=256 done
+20:31:40   [A1/A2/A3 correctness] fp16 L=512 done
+20:31:41   [A1/A2/A3 correctness] fp16 L=1024 done
+20:31:41   [A1/A2/A3 correctness] fp16 L=2048 done
+20:31:42   [A1/A2/A3 correctness] fp16 L=4096 done
+20:31:43   [A1] reference infeasible at L=8192 fp16
+20:31:48   [A1/A2/A3 correctness] fp16 L=8192 done
+20:31:48   [A1/A2/A3 correctness] fp32 L=256 done
+20:31:48   [A1/A2/A3 correctness] fp32 L=512 done
+20:31:48   [A1/A2/A3 correctness] fp32 L=1024 done
+20:31:48   [A1/A2/A3 correctness] fp32 L=2048 done
+20:31:50   [A1/A2/A3 correctness] fp32 L=4096 done
+20:31:50   [A1] reference infeasible at L=8192 fp32
+20:31:54   [A1/A2/A3 correctness] fp32 L=8192 done
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/kaggle/code/attn_ops.py:78: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+/kaggle/code/attn_ops.py:78: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+20:32:00   [A bench] fp16 L=256 done
+20:32:01   [A bench] fp16 L=512 done
+20:32:03   [A bench] fp16 L=1024 done
+20:32:09   [A bench] fp16 L=2048 done
+20:32:32   [A bench] fp16 L=4096 done
+20:34:07   [A bench] fp16 L=8192 done
+/kaggle/code/attn_ops.py:78: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, is_causal=True)
+20:34:07   [A bench] fp32 L=256 done
+20:34:08   [A bench] fp32 L=512 done
+20:34:09   [A bench] fp32 L=1024 done
+20:34:16   [A bench] fp32 L=2048 done
+20:34:40   [A bench] fp32 L=4096 done
+20:36:08   [A bench] fp32 L=8192 done
+20:36:08 done in 273s
+20:36:13 == Part C
+20:36:20 [C] GPU memory in use at start: 0 MB
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795638997.372530      63 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+20:38:00 [C1] validation written; GPU memory in use: 2954 MB
+20:38:04   [C] 1/180 KV-2048-start-0-00 L=2667 budget=21.4MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:38:44   [C] 11/180 KV-2048-start-2-00 L=2673 budget=21.6MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:39:24   [C] 21/180 KV-2048-start-8-00 L=2641 budget=22.0MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:40:04   [C] 31/180 KV-2048-middle-0-00 L=2676 budget=21.7MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:40:44   [C] 41/180 KV-2048-middle-2-00 L=2669 budget=21.5MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:41:23   [C] 51/180 KV-2048-middle-8-00 L=2647 budget=22.2MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=n
+20:42:04   [C] 61/180 KV-2048-end-0-00 L=2671 budget=21.6MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:42:44   [C] 71/180 KV-2048-end-2-00 L=2661 budget=21.3MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:43:25   [C] 81/180 KV-2048-end-8-00 L=2647 budget=22.2MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:44:11   [C] 91/180 KV-4096-start-0-00 L=5251 budget=42.7MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:45:28   [C] 101/180 KV-4096-start-2-00 L=5248 budget=42.7MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:46:47   [C] 111/180 KV-4096-start-8-00 L=5235 budget=42.3MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:48:04   [C] 121/180 KV-4096-middle-0-00 L=5246 budget=42.6MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:49:22   [C] 131/180 KV-4096-middle-2-00 L=5268 budget=43.2MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:50:39   [C] 141/180 KV-4096-middle-8-00 L=5243 budget=42.5MB ref=Y sinkrecent=n qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:51:56   [C] 151/180 KV-4096-end-0-00 L=5266 budget=43.2MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:53:14   [C] 161/180 KV-4096-end-2-00 L=5250 budget=42.7MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:54:31   [C] 171/180 KV-4096-end-8-00 L=5234 budget=42.3MB ref=Y sinkrecent=Y qaware=Y int4_tok=n int4_chk=Y hybrid=Y
+20:55:40 done in 1168s
+20:55:45 == Part C5 codec bench
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795640151.731483     135 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+20:56:00   [C5] B=1 L=2048 done
+20:56:04   [C5] B=1 L=4096 done
+20:56:17   [C5] B=8 L=2048 done
+20:56:42   [C5] B=8 L=4096 done
+20:56:42 done in 57s

@@ -1,0 +1,212 @@
+13:06:46 == setup: tokenizer agreement
+13:06:46 tokenizer check True 92
+13:06:46 == setup: generating course prefix banks (teacher, original_draft)
+13:10:38 finished
+13:10:49 == tests: toy chi-square
+13:11:20    toy correct_gamma2: chi2=35.99 p=0.09193 min_expected=788.9
+13:11:49    toy negative_control_gamma2: chi2=5377.62 p=0 min_expected=788.9
+13:12:19    toy correct_gamma1: chi2=30.39 p=0.2518 min_expected=788.9
+13:12:49    toy correct_gamma3: chi2=35.99 p=0.09193 min_expected=788.9
+13:12:58 == tests: real-model cache tests
+13:13:16 finished
+13:13:33 == train off_policy_s6304
+13:13:33    preparing frozen teacher-response collection
+13:13:41     [teacher pool seed 6304] {'math': 1536, 'short': 0} / {'math': 30000, 'short': 10000}
+13:13:43     [teacher pool seed 6304] {'math': 1536, 'short': 498} / {'math': 30000, 'short': 10000}
+13:13:44     [teacher pool seed 6304] {'math': 1536, 'short': 1113} / {'math': 30000, 'short': 10000}
+13:13:52     [teacher pool seed 6304] {'math': 3072, 'short': 1113} / {'math': 30000, 'short': 10000}
+13:14:00     [teacher pool seed 6304] {'math': 4601, 'short': 1113} / {'math': 30000, 'short': 10000}
+13:14:02     [teacher pool seed 6304] {'math': 4601, 'short': 1814} / {'math': 30000, 'short': 10000}
+13:14:10     [teacher pool seed 6304] {'math': 6137, 'short': 1814} / {'math': 30000, 'short': 10000}
+13:14:11     [teacher pool seed 6304] {'math': 6137, 'short': 2421} / {'math': 30000, 'short': 10000}
+13:14:19     [teacher pool seed 6304] {'math': 7673, 'short': 2421} / {'math': 30000, 'short': 10000}
+13:14:21     [teacher pool seed 6304] {'math': 7673, 'short': 2907} / {'math': 30000, 'short': 10000}
+13:14:29     [teacher pool seed 6304] {'math': 9140, 'short': 2907} / {'math': 30000, 'short': 10000}
+13:14:31     [teacher pool seed 6304] {'math': 9140, 'short': 3583} / {'math': 30000, 'short': 10000}
+13:14:39     [teacher pool seed 6304] {'math': 10526, 'short': 3583} / {'math': 30000, 'short': 10000}
+13:14:46     [teacher pool seed 6304] {'math': 12019, 'short': 3583} / {'math': 30000, 'short': 10000}
+13:14:48     [teacher pool seed 6304] {'math': 12019, 'short': 4100} / {'math': 30000, 'short': 10000}
+13:14:56     [teacher pool seed 6304] {'math': 13508, 'short': 4100} / {'math': 30000, 'short': 10000}
+13:14:58     [teacher pool seed 6304] {'math': 13508, 'short': 4762} / {'math': 30000, 'short': 10000}
+13:15:06     [teacher pool seed 6304] {'math': 14962, 'short': 4762} / {'math': 30000, 'short': 10000}
+13:15:07     [teacher pool seed 6304] {'math': 14962, 'short': 5418} / {'math': 30000, 'short': 10000}
+13:15:15     [teacher pool seed 6304] {'math': 16498, 'short': 5418} / {'math': 30000, 'short': 10000}
+13:15:17     [teacher pool seed 6304] {'math': 16498, 'short': 6075} / {'math': 30000, 'short': 10000}
+13:15:25     [teacher pool seed 6304] {'math': 18034, 'short': 6075} / {'math': 30000, 'short': 10000}
+13:15:33     [teacher pool seed 6304] {'math': 19570, 'short': 6075} / {'math': 30000, 'short': 10000}
+13:15:35     [teacher pool seed 6304] {'math': 19570, 'short': 6618} / {'math': 30000, 'short': 10000}
+13:15:42     [teacher pool seed 6304] {'math': 21051, 'short': 6618} / {'math': 30000, 'short': 10000}
+13:15:44     [teacher pool seed 6304] {'math': 21051, 'short': 7284} / {'math': 30000, 'short': 10000}
+13:15:52     [teacher pool seed 6304] {'math': 22554, 'short': 7284} / {'math': 30000, 'short': 10000}
+13:15:54     [teacher pool seed 6304] {'math': 22554, 'short': 7992} / {'math': 30000, 'short': 10000}
+13:16:02     [teacher pool seed 6304] {'math': 23953, 'short': 7992} / {'math': 30000, 'short': 10000}
+13:16:10     [teacher pool seed 6304] {'math': 25441, 'short': 7992} / {'math': 30000, 'short': 10000}
+13:16:11     [teacher pool seed 6304] {'math': 25441, 'short': 8518} / {'math': 30000, 'short': 10000}
+13:16:19     [teacher pool seed 6304] {'math': 26977, 'short': 8518} / {'math': 30000, 'short': 10000}
+13:16:21     [teacher pool seed 6304] {'math': 26977, 'short': 9229} / {'math': 30000, 'short': 10000}
+13:16:29     [teacher pool seed 6304] {'math': 28313, 'short': 9229} / {'math': 30000, 'short': 10000}
+13:16:31     [teacher pool seed 6304] {'math': 28313, 'short': 9707} / {'math': 30000, 'short': 10000}
+13:16:39     [teacher pool seed 6304] {'math': 29843, 'short': 9707} / {'math': 30000, 'short': 10000}
+13:16:40     [teacher pool seed 6304] {'math': 29843, 'short': 10002} / {'math': 30000, 'short': 10000}
+13:16:49     [teacher pool seed 6304] {'math': 30035, 'short': 10002} / {'math': 30000, 'short': 10000}
+13:17:04     [off_policy_s6304] update 10 scored={'math': 2304, 'short': 1113} KL/token=0.0752 skipped=0
+13:17:13     [off_policy_s6304] update 20 scored={'math': 5177, 'short': 1814} KL/token=0.1141 skipped=0
+13:17:25     [off_policy_s6304] update 30 scored={'math': 7673, 'short': 2679} KL/token=0.1879 skipped=0
+13:17:37     [off_policy_s6304] update 40 scored={'math': 10142, 'short': 3583} KL/token=0.2287 skipped=0
+13:17:46     [off_policy_s6304] update 50 scored={'math': 13316, 'short': 4100} KL/token=0.1018 skipped=0
+13:18:00     [off_policy_s6304] update 60 scored={'math': 14962, 'short': 5370} KL/token=0.2135 skipped=0
+13:18:10     [off_policy_s6304] update 70 scored={'math': 17842, 'short': 6075} KL/token=0.2352 skipped=0
+13:18:19     [off_policy_s6304] update 80 scored={'math': 20859, 'short': 6618} KL/token=0.1179 skipped=1
+13:18:33     [off_policy_s6304] update 90 scored={'math': 22645, 'short': 7992} KL/token=0.1523 skipped=1
+13:18:43     [off_policy_s6304] update 100 scored={'math': 25633, 'short': 8518} KL/token=0.1806 skipped=1
+13:18:52     [off_policy_s6304] update 110 scored={'math': 28121, 'short': 9229} KL/token=0.2608 skipped=1
+13:19:03     [off_policy_s6304] update 118 scored={'math': 30000, 'short': 10000} KL/token=0.1769 skipped=1
+13:19:04    done off_policy_s6304: updates=118 skipped=1 time=133s
+13:19:04 == train on_policy_s6304
+13:21:39     [on_policy_s6304] update 10 scored={'math': 2271, 'short': 718} KL/token=0.3519 skipped=1
+13:23:51     [on_policy_s6304] update 20 scored={'math': 4191, 'short': 1395} KL/token=0.3517 skipped=1
+13:26:01     [on_policy_s6304] update 30 scored={'math': 6111, 'short': 2058} KL/token=0.4001 skipped=1
+13:28:27     [on_policy_s6304] update 40 scored={'math': 8223, 'short': 2766} KL/token=0.3011 skipped=1
+13:30:46     [on_policy_s6304] update 50 scored={'math': 10335, 'short': 3420} KL/token=0.3265 skipped=2
+13:33:11     [on_policy_s6304] update 60 scored={'math': 12447, 'short': 4134} KL/token=0.3668 skipped=2
+13:35:33     [on_policy_s6304] update 70 scored={'math': 14539, 'short': 4826} KL/token=0.2856 skipped=2
+13:37:58     [on_policy_s6304] update 80 scored={'math': 16742, 'short': 5528} KL/token=0.3129 skipped=2
+13:40:10     [on_policy_s6304] update 90 scored={'math': 18662, 'short': 6198} KL/token=0.2982 skipped=2
+13:42:31     [on_policy_s6304] update 100 scored={'math': 20760, 'short': 6868} KL/token=0.2400 skipped=2
+13:44:57     [on_policy_s6304] update 110 scored={'math': 22926, 'short': 7588} KL/token=0.1345 skipped=2
+13:47:17     [on_policy_s6304] update 120 scored={'math': 24987, 'short': 8303} KL/token=0.3418 skipped=2
+13:49:36     [on_policy_s6304] update 130 scored={'math': 27034, 'short': 8994} KL/token=0.2360 skipped=2
+13:51:55     [on_policy_s6304] update 140 scored={'math': 29087, 'short': 9671} KL/token=0.2291 skipped=2
+13:53:01     [on_policy_s6304] update 145 scored={'math': 30000, 'short': 10000} KL/token=0.0382 skipped=2
+13:53:02    done on_policy_s6304: updates=145 skipped=2 time=2036s
+13:53:02 == train off_policy_s6305
+13:53:02    preparing frozen teacher-response collection
+13:53:10     [teacher pool seed 6305] {'math': 1418, 'short': 0} / {'math': 30000, 'short': 10000}
+13:53:12     [teacher pool seed 6305] {'math': 1418, 'short': 524} / {'math': 30000, 'short': 10000}
+13:53:20     [teacher pool seed 6305] {'math': 2951, 'short': 524} / {'math': 30000, 'short': 10000}
+13:53:22     [teacher pool seed 6305] {'math': 2951, 'short': 1160} / {'math': 30000, 'short': 10000}
+13:53:30     [teacher pool seed 6305] {'math': 4344, 'short': 1160} / {'math': 30000, 'short': 10000}
+13:53:32     [teacher pool seed 6305] {'math': 4344, 'short': 1688} / {'math': 30000, 'short': 10000}
+13:53:40     [teacher pool seed 6305] {'math': 5848, 'short': 1688} / {'math': 30000, 'short': 10000}
+13:53:41     [teacher pool seed 6305] {'math': 5848, 'short': 2396} / {'math': 30000, 'short': 10000}
+13:53:49     [teacher pool seed 6305] {'math': 7332, 'short': 2396} / {'math': 30000, 'short': 10000}
+13:53:51     [teacher pool seed 6305] {'math': 7332, 'short': 2969} / {'math': 30000, 'short': 10000}
+13:53:59     [teacher pool seed 6305] {'math': 8758, 'short': 2969} / {'math': 30000, 'short': 10000}
+13:54:07     [teacher pool seed 6305] {'math': 10257, 'short': 2969} / {'math': 30000, 'short': 10000}
+13:54:09     [teacher pool seed 6305] {'math': 10257, 'short': 3557} / {'math': 30000, 'short': 10000}
+13:54:17     [teacher pool seed 6305] {'math': 11717, 'short': 3557} / {'math': 30000, 'short': 10000}
+13:54:18     [teacher pool seed 6305] {'math': 11717, 'short': 4254} / {'math': 30000, 'short': 10000}
+13:54:26     [teacher pool seed 6305] {'math': 12992, 'short': 4254} / {'math': 30000, 'short': 10000}
+13:54:29     [teacher pool seed 6305] {'math': 12992, 'short': 4876} / {'math': 30000, 'short': 10000}
+13:54:36     [teacher pool seed 6305] {'math': 14422, 'short': 4876} / {'math': 30000, 'short': 10000}
+13:54:44     [teacher pool seed 6305] {'math': 15899, 'short': 4876} / {'math': 30000, 'short': 10000}
+13:54:46     [teacher pool seed 6305] {'math': 15899, 'short': 5508} / {'math': 30000, 'short': 10000}
+13:54:54     [teacher pool seed 6305] {'math': 17392, 'short': 5508} / {'math': 30000, 'short': 10000}
+13:54:56     [teacher pool seed 6305] {'math': 17392, 'short': 6008} / {'math': 30000, 'short': 10000}
+13:55:04     [teacher pool seed 6305] {'math': 18928, 'short': 6008} / {'math': 30000, 'short': 10000}
+13:55:06     [teacher pool seed 6305] {'math': 18928, 'short': 6677} / {'math': 30000, 'short': 10000}
+13:55:14     [teacher pool seed 6305] {'math': 20432, 'short': 6677} / {'math': 30000, 'short': 10000}
+13:55:15     [teacher pool seed 6305] {'math': 20432, 'short': 7238} / {'math': 30000, 'short': 10000}
+13:55:23     [teacher pool seed 6305] {'math': 21802, 'short': 7238} / {'math': 30000, 'short': 10000}
+13:55:25     [teacher pool seed 6305] {'math': 21802, 'short': 7823} / {'math': 30000, 'short': 10000}
+13:55:33     [teacher pool seed 6305] {'math': 23338, 'short': 7823} / {'math': 30000, 'short': 10000}
+13:55:41     [teacher pool seed 6305] {'math': 24819, 'short': 7823} / {'math': 30000, 'short': 10000}
+13:55:42     [teacher pool seed 6305] {'math': 24819, 'short': 8499} / {'math': 30000, 'short': 10000}
+13:55:50     [teacher pool seed 6305] {'math': 26227, 'short': 8499} / {'math': 30000, 'short': 10000}
+13:55:52     [teacher pool seed 6305] {'math': 26227, 'short': 8967} / {'math': 30000, 'short': 10000}
+13:56:00     [teacher pool seed 6305] {'math': 27754, 'short': 8967} / {'math': 30000, 'short': 10000}
+13:56:02     [teacher pool seed 6305] {'math': 27754, 'short': 9644} / {'math': 30000, 'short': 10000}
+13:56:10     [teacher pool seed 6305] {'math': 29280, 'short': 9644} / {'math': 30000, 'short': 10000}
+13:56:11     [teacher pool seed 6305] {'math': 29280, 'short': 10009} / {'math': 30000, 'short': 10000}
+13:56:19     [teacher pool seed 6305] {'math': 30023, 'short': 10009} / {'math': 30000, 'short': 10000}
+13:56:30     [off_policy_s6305] update 10 scored={'math': 2951, 'short': 601} KL/token=0.1353 skipped=0
+13:56:44     [off_policy_s6305] update 20 scored={'math': 5080, 'short': 1688} KL/token=0.1226 skipped=0
+13:56:55     [off_policy_s6305] update 30 scored={'math': 7332, 'short': 2740} KL/token=0.1607 skipped=2
+13:57:06     [off_policy_s6305] update 40 scored={'math': 10257, 'short': 3331} KL/token=0.2199 skipped=2
+13:57:17     [off_policy_s6305] update 50 scored={'math': 12542, 'short': 4254} KL/token=0.1444 skipped=2
+13:57:26     [off_policy_s6305] update 60 scored={'math': 15190, 'short': 4876} KL/token=0.2051 skipped=2
+13:57:41     [off_policy_s6305] update 70 scored={'math': 17584, 'short': 6008} KL/token=0.1362 skipped=2
+13:57:50     [off_policy_s6305] update 80 scored={'math': 20432, 'short': 6677} KL/token=0.1025 skipped=2
+13:58:04     [off_policy_s6305] update 90 scored={'math': 22762, 'short': 7823} KL/token=0.1264 skipped=2
+13:58:14     [off_policy_s6305] update 100 scored={'math': 25459, 'short': 8499} KL/token=0.3911 skipped=2
+13:58:28     [off_policy_s6305] update 110 scored={'math': 27754, 'short': 9580} KL/token=0.2012 skipped=2
+13:58:33     [off_policy_s6305] update 118 scored={'math': 30000, 'short': 10000} KL/token=0.2348 skipped=2
+13:58:35    done off_policy_s6305: updates=118 skipped=2 time=133s
+13:58:35 == train on_policy_s6305
+14:01:06     [on_policy_s6305] update 10 scored={'math': 2227, 'short': 710} KL/token=0.3781 skipped=1
+14:03:28     [on_policy_s6305] update 20 scored={'math': 4339, 'short': 1402} KL/token=0.3448 skipped=2
+14:05:52     [on_policy_s6305] update 30 scored={'math': 6451, 'short': 2103} KL/token=0.4014 skipped=2
+14:08:04     [on_policy_s6305] update 40 scored={'math': 8344, 'short': 2811} KL/token=0.2143 skipped=2
+14:10:35     [on_policy_s6305] update 50 scored={'math': 10611, 'short': 3485} KL/token=0.3721 skipped=2
+14:12:54     [on_policy_s6305] update 60 scored={'math': 12640, 'short': 4170} KL/token=0.3067 skipped=2
+14:15:16     [on_policy_s6305] update 70 scored={'math': 14752, 'short': 4858} KL/token=0.2579 skipped=2
+14:17:30     [on_policy_s6305] update 80 scored={'math': 16672, 'short': 5574} KL/token=0.2672 skipped=2
+14:19:51     [on_policy_s6305] update 90 scored={'math': 18734, 'short': 6259} KL/token=0.2579 skipped=2
+14:22:11     [on_policy_s6305] update 100 scored={'math': 20846, 'short': 6943} KL/token=0.2904 skipped=2
+14:24:37     [on_policy_s6305] update 110 scored={'math': 22958, 'short': 7666} KL/token=0.4029 skipped=2
+14:26:58     [on_policy_s6305] update 120 scored={'math': 25070, 'short': 8343} KL/token=0.2659 skipped=2
+14:29:16     [on_policy_s6305] update 130 scored={'math': 27130, 'short': 9011} KL/token=0.3233 skipped=2
+14:31:42     [on_policy_s6305] update 140 scored={'math': 29242, 'short': 9755} KL/token=0.3907 skipped=2
+14:32:33     [on_policy_s6305] update 144 scored={'math': 30000, 'short': 10000} KL/token=0.3084 skipped=2
+14:32:35    done on_policy_s6305: updates=144 skipped=2 time=2037s
+14:32:35 finished
+14:32:56 == eval: exact-speculative bank (original draft, gamma=4)
+14:41:16 == eval: own-policy bank of off_policy_s6304
+14:42:51 == eval: own-policy bank of off_policy_s6305
+14:44:29 == eval: own-policy bank of on_policy_s6304
+14:46:02 == eval: own-policy bank of on_policy_s6305
+14:47:35 == eval: metrics on bank teacher (3807 prefixes)
+14:47:35     [bank metrics] 0/120
+14:47:48     [bank metrics] 40/120
+14:47:59     [bank metrics] 80/120
+14:48:09 == eval: metrics on bank original_draft (3910 prefixes)
+14:48:09     [bank metrics] 0/120
+14:48:22     [bank metrics] 40/120
+14:48:33     [bank metrics] 80/120
+14:48:42 == eval: metrics on bank exact_spec_original_gamma4 (3469 prefixes)
+14:48:43     [bank metrics] 0/120
+14:48:55     [bank metrics] 40/120
+14:49:06     [bank metrics] 80/120
+14:49:15 == eval: metrics on bank own_off_policy_s6304 (4186 prefixes)
+14:49:15     [bank metrics] 0/120
+14:49:28     [bank metrics] 40/120
+14:49:39     [bank metrics] 80/120
+14:49:49 == eval: metrics on bank own_off_policy_s6305 (4205 prefixes)
+14:49:49     [bank metrics] 0/120
+14:50:02     [bank metrics] 40/120
+14:50:13     [bank metrics] 80/120
+14:50:23 == eval: metrics on bank own_on_policy_s6304 (3984 prefixes)
+14:50:23     [bank metrics] 0/120
+14:50:35     [bank metrics] 40/120
+14:50:46     [bank metrics] 80/120
+14:50:56 == eval: metrics on bank own_on_policy_s6305 (4111 prefixes)
+14:50:56     [bank metrics] 0/120
+14:51:09     [bank metrics] 40/120
+14:51:20     [bank metrics] 80/120
+14:51:31 == eval: target-vs-speculative consistency samples
+15:12:18 == eval: standalone accuracy
+15:24:19 finished
+15:24:36 == bench: warm setup
+15:24:45 == bench: isolated decode costs
+15:25:05 == bench: rep 0 gamma 2 draft original
+15:31:35 == bench: rep 0 gamma 2 draft off_policy_s6304
+15:37:57 == bench: rep 0 gamma 2 draft off_policy_s6305
+15:44:17 == bench: rep 0 gamma 2 draft on_policy_s6304
+15:50:41 == bench: rep 0 gamma 2 draft on_policy_s6305
+15:57:00 == bench: rep 0 gamma 4 draft original
+16:03:45 == bench: rep 0 gamma 4 draft off_policy_s6304
+16:10:28 == bench: rep 0 gamma 4 draft off_policy_s6305
+16:17:11 == bench: rep 0 gamma 4 draft on_policy_s6304
+16:24:02 == bench: rep 0 gamma 4 draft on_policy_s6305
+16:30:42 == bench: rep 1 gamma 4 draft off_policy_s6305
+16:37:23 == bench: rep 1 gamma 4 draft on_policy_s6304
+16:44:13 == bench: rep 1 gamma 4 draft on_policy_s6305
+16:50:50 == bench: rep 1 gamma 4 draft original
+16:57:41 == bench: rep 1 gamma 4 draft off_policy_s6304
+17:04:23 == bench: rep 1 gamma 2 draft off_policy_s6305
+17:10:38 == bench: rep 1 gamma 2 draft on_policy_s6304
+17:17:02 == bench: rep 1 gamma 2 draft on_policy_s6305
+17:23:16 == bench: rep 1 gamma 2 draft original
+17:29:35 == bench: rep 1 gamma 2 draft off_policy_s6304
+17:56:18 == bench: unmerged adapter wrapper timing
+18:05:24 finished

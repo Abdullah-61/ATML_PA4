@@ -1,0 +1,5 @@
+ method  kv_cache_bytes_per_layer  linear_state_bytes_per_layer  total_state_bytes_per_layer  pairs_per_head[dense]  pairs_per_head[window]  pairs_per_head[linear]  pairs_per_head[dilated]
+  dense                    262144                             0                       262144                32896.0                     NaN                     NaN                      NaN
+ window                     65536                             0                        65536                    NaN                 14368.0                     NaN                      NaN
+ linear                         0                         16896                        16896                    NaN                     NaN                 32896.0                      NaN
+dilated                    162304                             0                       162304                    NaN                 14368.0                     NaN                   8320.0

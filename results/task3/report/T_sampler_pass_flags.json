@@ -1,0 +1,10 @@
+{
+ "passes": {
+  "correct_not_rejected": true,
+  "negative_control_rejected": true,
+  "min_expected_ge_10": true
+ },
+ "full_accept": true,
+ "one_token": true,
+ "gamma0_final": true
+}

@@ -1,0 +1,11 @@
+method,dtype,backend
+dense,fp16,python/torch-ops
+dense,fp32,python/torch-ops
+sdpa_default,fp16,efficient
+sdpa_default,fp32,efficient
+sdpa_efficient,fp16,efficient
+sdpa_efficient,fp32,efficient
+sdpa_math,fp16,math/other(gemm+softmax)
+sdpa_math,fp32,math/other(gemm+softmax)
+tiled_128,fp16,python/torch-ops
+tiled_128,fp32,python/torch-ops
