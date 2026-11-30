@@ -1,35 +1,35 @@
  gamma                                                  comparison      diff     ci_lo     ci_hi  n_prompts
-     2 off_policy_s6304: spec/target throughput ratio (per prompt)  0.886516  0.858085  0.912555        120
-     2 off_policy_s6305: spec/target throughput ratio (per prompt)  0.893027  0.866776  0.917542        120
-     2  on_policy_s6304: spec/target throughput ratio (per prompt)  0.881194  0.857196  0.903994        120
-     2  on_policy_s6305: spec/target throughput ratio (per prompt)  0.886040  0.855631  0.912850        120
-     2         original: spec/target throughput ratio (per prompt)  0.886071  0.859956  0.910529        120
-     2        throughput ratio: on_policy_s6304 - off_policy_s6304 -0.005321 -0.018852  0.009079        120
-     2               throughput ratio: off_policy_s6304 - original  0.000445 -0.015068  0.016094        120
-     2                throughput ratio: on_policy_s6304 - original -0.004877 -0.020449  0.011548        120
-     2        throughput ratio: on_policy_s6305 - off_policy_s6305 -0.006987 -0.020984  0.006215        120
-     2               throughput ratio: off_policy_s6305 - original  0.006956 -0.009317  0.023540        120
-     2                throughput ratio: on_policy_s6305 - original -0.000031 -0.020443  0.021033        120
-     2       accepted/examined: on_policy_s6304 - off_policy_s6304 -0.013388 -0.022652 -0.004158        120
-     2              accepted/examined: off_policy_s6304 - original  0.009901 -0.002412  0.021700        120
-     2               accepted/examined: on_policy_s6304 - original -0.003487 -0.015974  0.008566        120
-     2       accepted/examined: on_policy_s6305 - off_policy_s6305  0.007506 -0.001999  0.017392        120
-     2              accepted/examined: off_policy_s6305 - original  0.008364 -0.004808  0.021347        120
-     2               accepted/examined: on_policy_s6305 - original  0.015870  0.002414  0.029309        120
-     4 off_policy_s6304: spec/target throughput ratio (per prompt)  0.803583  0.770100  0.833738        120
-     4 off_policy_s6305: spec/target throughput ratio (per prompt)  0.787815  0.756842  0.817225        120
-     4  on_policy_s6304: spec/target throughput ratio (per prompt)  0.785821  0.752238  0.816923        120
-     4  on_policy_s6305: spec/target throughput ratio (per prompt)  0.798262  0.764829  0.830479        120
-     4         original: spec/target throughput ratio (per prompt)  0.780954  0.747743  0.809993        120
-     4        throughput ratio: on_policy_s6304 - off_policy_s6304 -0.017762 -0.034958  0.000556        120
-     4               throughput ratio: off_policy_s6304 - original  0.022629  0.000576  0.045489        120
-     4                throughput ratio: on_policy_s6304 - original  0.004868 -0.014341  0.025053        120
-     4        throughput ratio: on_policy_s6305 - off_policy_s6305  0.010447 -0.003717  0.025770        120
-     4               throughput ratio: off_policy_s6305 - original  0.006861 -0.012885  0.026556        120
-     4                throughput ratio: on_policy_s6305 - original  0.017308 -0.002285  0.038891        120
-     4       accepted/examined: on_policy_s6304 - off_policy_s6304 -0.012913 -0.023289 -0.002622        120
-     4              accepted/examined: off_policy_s6304 - original  0.014775  0.001720  0.028483        120
-     4               accepted/examined: on_policy_s6304 - original  0.001862 -0.010155  0.014940        120
-     4       accepted/examined: on_policy_s6305 - off_policy_s6305  0.005423 -0.003031  0.014932        120
-     4              accepted/examined: off_policy_s6305 - original  0.010576 -0.001374  0.023543        120
-     4               accepted/examined: on_policy_s6305 - original  0.015998  0.002551  0.030288        120
+     2 off_policy_s6304: spec/target throughput ratio (per prompt)  0.894279  0.867690  0.920099        120
+     2 off_policy_s6305: spec/target throughput ratio (per prompt)  0.897114  0.871690  0.920277        120
+     2  on_policy_s6304: spec/target throughput ratio (per prompt)  0.884252  0.856640  0.910587        120
+     2  on_policy_s6305: spec/target throughput ratio (per prompt)  0.880399  0.852667  0.905929        120
+     2         original: spec/target throughput ratio (per prompt)  0.881910  0.856526  0.905395        120
+     2        throughput ratio: on_policy_s6304 - off_policy_s6304 -0.010027 -0.026143  0.005489        120
+     2               throughput ratio: off_policy_s6304 - original  0.012369 -0.000988  0.027082        120
+     2                throughput ratio: on_policy_s6304 - original  0.002342 -0.016983  0.021050        120
+     2        throughput ratio: on_policy_s6305 - off_policy_s6305 -0.016715 -0.028835 -0.005881        120
+     2               throughput ratio: off_policy_s6305 - original  0.015205 -0.001076  0.031988        120
+     2                throughput ratio: on_policy_s6305 - original -0.001510 -0.019892  0.017295        120
+     2       accepted/examined: on_policy_s6304 - off_policy_s6304 -0.009954 -0.022583  0.001744        120
+     2              accepted/examined: off_policy_s6304 - original  0.013025  0.000125  0.025937        120
+     2               accepted/examined: on_policy_s6304 - original  0.003071 -0.012710  0.018878        120
+     2       accepted/examined: on_policy_s6305 - off_policy_s6305 -0.016366 -0.027307 -0.006403        120
+     2              accepted/examined: off_policy_s6305 - original  0.027030  0.013462  0.041031        120
+     2               accepted/examined: on_policy_s6305 - original  0.010664 -0.002840  0.024544        120
+     4 off_policy_s6304: spec/target throughput ratio (per prompt)  0.802717  0.770309  0.834059        120
+     4 off_policy_s6305: spec/target throughput ratio (per prompt)  0.794638  0.762032  0.823862        120
+     4  on_policy_s6304: spec/target throughput ratio (per prompt)  0.798305  0.764936  0.828701        120
+     4  on_policy_s6305: spec/target throughput ratio (per prompt)  0.779295  0.747288  0.809487        120
+     4         original: spec/target throughput ratio (per prompt)  0.777150  0.743621  0.805880        120
+     4        throughput ratio: on_policy_s6304 - off_policy_s6304 -0.004413 -0.020753  0.009556        120
+     4               throughput ratio: off_policy_s6304 - original  0.025568  0.005671  0.048330        120
+     4                throughput ratio: on_policy_s6304 - original  0.021155  0.000924  0.041839        120
+     4        throughput ratio: on_policy_s6305 - off_policy_s6305 -0.015343 -0.030300 -0.001308        120
+     4               throughput ratio: off_policy_s6305 - original  0.017489  0.001251  0.033942        120
+     4                throughput ratio: on_policy_s6305 - original  0.002146 -0.015395  0.021012        120
+     4       accepted/examined: on_policy_s6304 - off_policy_s6304 -0.006928 -0.018632  0.002594        120
+     4              accepted/examined: off_policy_s6304 - original  0.019878  0.006442  0.034009        120
+     4               accepted/examined: on_policy_s6304 - original  0.012949 -0.000047  0.026552        120
+     4       accepted/examined: on_policy_s6305 - off_policy_s6305 -0.009314 -0.019174 -0.000230        120
+     4              accepted/examined: off_policy_s6305 - original  0.016241  0.004454  0.029192        120
+     4               accepted/examined: on_policy_s6305 - original  0.006927 -0.006023  0.021061        120

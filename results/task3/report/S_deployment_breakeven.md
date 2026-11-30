@@ -1,11 +1,11 @@
            draft  gamma  upfront_cost_s  saving_ms_per_request_vs_target_only requests_to_amortise_vs_target_only  incremental_saving_vs_original_draft_ms  requests_to_amortise_vs_original
-off_policy_s6304      2      326.043315                            -26.874650                                None                                63.281086                       5152.302798
-off_policy_s6304      4      326.043315                           -221.524604                                None                                48.534542                       6717.758089
-off_policy_s6305      2      326.621701                            -33.904593                                None                                56.251143                       5806.490069
-off_policy_s6305      4      326.621701                           -176.538342                                None                                93.520805                       3492.503093
- on_policy_s6304      2     2030.347165                            -92.434924                                None                                -2.279188                               NaN
- on_policy_s6304      4     2030.347165                           -266.361697                                None                                 3.697449                     549121.014491
- on_policy_s6305      2     2032.094365                            -22.322945                                None                                67.832790                      29957.404922
- on_policy_s6305      4     2032.094365                           -182.923966                                None                                87.135181                      23321.169893
-        original      2        0.000000                            -90.155736                                None                                      NaN                               NaN
-        original      4        0.000000                           -270.059147                                None                                      NaN                               NaN
+off_policy_s6304      2      411.010665                            -82.787771                                None                                25.665919                      16013.869229
+off_policy_s6304      4      411.010665                           -204.039617                                None                               102.243179                       4019.932375
+off_policy_s6305      2      405.962840                            -60.293791                                None                                48.159898                       8429.478821
+off_policy_s6305      4      405.962840                           -214.908240                                None                                91.374556                       4442.843369
+ on_policy_s6304      2     2323.044498                            -67.903543                                None                                40.550147                      57288.189435
+ on_policy_s6304      4     2323.044498                           -230.036149                                None                                76.246647                      30467.497276
+ on_policy_s6305      2     2303.391867                            -90.520274                                None                                17.933415                     128441.339805
+ on_policy_s6305      4     2303.391867                           -236.692356                                None                                69.590440                      33099.257226
+        original      2        0.000000                           -108.453689                                None                                      NaN                               NaN
+        original      4        0.000000                           -306.282796                                None                                      NaN                               NaN

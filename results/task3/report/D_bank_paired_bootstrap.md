@@ -1,85 +1,85 @@
                       bank metric  seed                         comparison      diff     ci_lo     ci_hi  n_prompts
-exact_spec_original_gamma4     tv  6304 on_policy_s6304 - off_policy_s6304  0.009922  0.005597  0.014473        120
-exact_spec_original_gamma4     tv  6304        off_policy_s6304 - original -0.012229 -0.020816 -0.005084        120
-exact_spec_original_gamma4     tv  6304         on_policy_s6304 - original -0.002307 -0.011518  0.005250        120
-exact_spec_original_gamma4     tv  6305 on_policy_s6305 - off_policy_s6305 -0.004221 -0.008023 -0.000869        120
-exact_spec_original_gamma4     tv  6305        off_policy_s6305 - original -0.008031 -0.014835 -0.002266        120
-exact_spec_original_gamma4     tv  6305         on_policy_s6305 - original -0.012252 -0.020982 -0.004776        120
-exact_spec_original_gamma4    fkl  6304 on_policy_s6304 - off_policy_s6304  0.017709  0.007346  0.029714        120
-exact_spec_original_gamma4    fkl  6304        off_policy_s6304 - original -0.047418 -0.065954 -0.031575        120
-exact_spec_original_gamma4    fkl  6304         on_policy_s6304 - original -0.029709 -0.049492 -0.011804        120
-exact_spec_original_gamma4    fkl  6305 on_policy_s6305 - off_policy_s6305  0.000714 -0.006910  0.007109        120
-exact_spec_original_gamma4    fkl  6305        off_policy_s6305 - original -0.046174 -0.062776 -0.032435        120
-exact_spec_original_gamma4    fkl  6305         on_policy_s6305 - original -0.045459 -0.064347 -0.029665        120
-            original_draft     tv  6304 on_policy_s6304 - off_policy_s6304  0.009379  0.004677  0.014511        120
-            original_draft     tv  6304        off_policy_s6304 - original -0.010411 -0.016155 -0.005430        120
-            original_draft     tv  6304         on_policy_s6304 - original -0.001032 -0.005676  0.004049        120
-            original_draft     tv  6305 on_policy_s6305 - off_policy_s6305 -0.002494 -0.005244 -0.000043        120
-            original_draft     tv  6305        off_policy_s6305 - original -0.006297 -0.010499 -0.002202        120
-            original_draft     tv  6305         on_policy_s6305 - original -0.008791 -0.013609 -0.004369        120
-            original_draft    fkl  6304 on_policy_s6304 - off_policy_s6304  0.024474  0.002296  0.050453        120
-            original_draft    fkl  6304        off_policy_s6304 - original -0.062828 -0.086417 -0.043192        120
-            original_draft    fkl  6304         on_policy_s6304 - original -0.038354 -0.068171 -0.008448        120
-            original_draft    fkl  6305 on_policy_s6305 - off_policy_s6305 -0.002032 -0.008556  0.005546        120
-            original_draft    fkl  6305        off_policy_s6305 - original -0.063227 -0.090584 -0.041521        120
-            original_draft    fkl  6305         on_policy_s6305 - original -0.065259 -0.093127 -0.044011        120
-      own_off_policy_s6304     tv  6304 on_policy_s6304 - off_policy_s6304  0.005057  0.002729  0.007472        120
-      own_off_policy_s6304     tv  6304        off_policy_s6304 - original -0.014841 -0.019450 -0.010249        120
-      own_off_policy_s6304     tv  6304         on_policy_s6304 - original -0.009784 -0.015432 -0.004371        120
-      own_off_policy_s6304     tv  6305 on_policy_s6305 - off_policy_s6305 -0.003605 -0.006655 -0.000846        120
-      own_off_policy_s6304     tv  6305        off_policy_s6305 - original -0.012449 -0.017417 -0.007328        120
-      own_off_policy_s6304     tv  6305         on_policy_s6305 - original -0.016054 -0.020812 -0.011560        120
-      own_off_policy_s6304    fkl  6304 on_policy_s6304 - off_policy_s6304  0.001519 -0.008071  0.013616        120
-      own_off_policy_s6304    fkl  6304        off_policy_s6304 - original -0.068127 -0.083211 -0.053262        120
-      own_off_policy_s6304    fkl  6304         on_policy_s6304 - original -0.066608 -0.086994 -0.044781        120
-      own_off_policy_s6304    fkl  6305 on_policy_s6305 - off_policy_s6305 -0.009658 -0.018949 -0.002012        120
-      own_off_policy_s6304    fkl  6305        off_policy_s6305 - original -0.070487 -0.087480 -0.053480        120
-      own_off_policy_s6304    fkl  6305         on_policy_s6305 - original -0.080144 -0.096970 -0.064253        120
-      own_off_policy_s6305     tv  6304 on_policy_s6304 - off_policy_s6304  0.006298  0.003510  0.009116        120
-      own_off_policy_s6305     tv  6304        off_policy_s6304 - original -0.016094 -0.020559 -0.011690        120
-      own_off_policy_s6305     tv  6304         on_policy_s6304 - original -0.009796 -0.014634 -0.004616        120
-      own_off_policy_s6305     tv  6305 on_policy_s6305 - off_policy_s6305 -0.003925 -0.006694 -0.001358        120
-      own_off_policy_s6305     tv  6305        off_policy_s6305 - original -0.012635 -0.016705 -0.008734        120
-      own_off_policy_s6305     tv  6305         on_policy_s6305 - original -0.016560 -0.021174 -0.012182        120
-      own_off_policy_s6305    fkl  6304 on_policy_s6304 - off_policy_s6304  0.009657 -0.003796  0.027781        120
-      own_off_policy_s6305    fkl  6304        off_policy_s6304 - original -0.068704 -0.081512 -0.055265        120
-      own_off_policy_s6305    fkl  6304         on_policy_s6304 - original -0.059047 -0.079129 -0.033646        120
-      own_off_policy_s6305    fkl  6305 on_policy_s6305 - off_policy_s6305 -0.007035 -0.012183 -0.002141        120
-      own_off_policy_s6305    fkl  6305        off_policy_s6305 - original -0.066591 -0.081012 -0.052166        120
-      own_off_policy_s6305    fkl  6305         on_policy_s6305 - original -0.073627 -0.087502 -0.058829        120
-       own_on_policy_s6304     tv  6304 on_policy_s6304 - off_policy_s6304  0.001472 -0.001530  0.004648        120
-       own_on_policy_s6304     tv  6304        off_policy_s6304 - original -0.013883 -0.019669 -0.008246        120
-       own_on_policy_s6304     tv  6304         on_policy_s6304 - original -0.012411 -0.017894 -0.006705        120
-       own_on_policy_s6304     tv  6305 on_policy_s6305 - off_policy_s6305 -0.005751 -0.008282 -0.003136        120
-       own_on_policy_s6304     tv  6305        off_policy_s6305 - original -0.011763 -0.017254 -0.006551        120
-       own_on_policy_s6304     tv  6305         on_policy_s6305 - original -0.017514 -0.022701 -0.012578        120
-       own_on_policy_s6304    fkl  6304 on_policy_s6304 - off_policy_s6304  0.005505 -0.012154  0.026653        120
-       own_on_policy_s6304    fkl  6304        off_policy_s6304 - original -0.070578 -0.092494 -0.050343        120
-       own_on_policy_s6304    fkl  6304         on_policy_s6304 - original -0.065073 -0.089643 -0.038392        120
-       own_on_policy_s6304    fkl  6305 on_policy_s6305 - off_policy_s6305 -0.011622 -0.018244 -0.003778        120
-       own_on_policy_s6304    fkl  6305        off_policy_s6305 - original -0.070937 -0.092900 -0.050597        120
-       own_on_policy_s6304    fkl  6305         on_policy_s6305 - original -0.082559 -0.102679 -0.063273        120
-       own_on_policy_s6305     tv  6304 on_policy_s6304 - off_policy_s6304  0.004594  0.001925  0.007416        120
-       own_on_policy_s6305     tv  6304        off_policy_s6304 - original -0.014775 -0.019726 -0.009826        120
-       own_on_policy_s6305     tv  6304         on_policy_s6304 - original -0.010181 -0.015337 -0.004843        120
-       own_on_policy_s6305     tv  6305 on_policy_s6305 - off_policy_s6305 -0.006306 -0.009366 -0.003289        120
-       own_on_policy_s6305     tv  6305        off_policy_s6305 - original -0.011990 -0.017074 -0.006634        120
-       own_on_policy_s6305     tv  6305         on_policy_s6305 - original -0.018296 -0.022995 -0.013893        120
-       own_on_policy_s6305    fkl  6304 on_policy_s6304 - off_policy_s6304  0.007077 -0.007316  0.025389        120
-       own_on_policy_s6305    fkl  6304        off_policy_s6304 - original -0.074222 -0.093320 -0.056118        120
-       own_on_policy_s6305    fkl  6304         on_policy_s6304 - original -0.067145 -0.092869 -0.040511        120
-       own_on_policy_s6305    fkl  6305 on_policy_s6305 - off_policy_s6305 -0.012514 -0.022137 -0.004319        120
-       own_on_policy_s6305    fkl  6305        off_policy_s6305 - original -0.072140 -0.090838 -0.053855        120
-       own_on_policy_s6305    fkl  6305         on_policy_s6305 - original -0.084654 -0.104183 -0.066556        120
-                   teacher     tv  6304 on_policy_s6304 - off_policy_s6304  0.007930  0.004721  0.011229        120
-                   teacher     tv  6304        off_policy_s6304 - original -0.006554 -0.012680 -0.000725        120
-                   teacher     tv  6304         on_policy_s6304 - original  0.001376 -0.005370  0.007605        120
-                   teacher     tv  6305 on_policy_s6305 - off_policy_s6305 -0.000963 -0.004116  0.001926        120
-                   teacher     tv  6305        off_policy_s6305 - original -0.002723 -0.008346  0.002409        120
-                   teacher     tv  6305         on_policy_s6305 - original -0.003686 -0.010053  0.002186        120
-                   teacher    fkl  6304 on_policy_s6304 - off_policy_s6304  0.009929  0.001408  0.018979        120
-                   teacher    fkl  6304        off_policy_s6304 - original -0.041156 -0.057729 -0.025749        120
-                   teacher    fkl  6304         on_policy_s6304 - original -0.031227 -0.050386 -0.012379        120
-                   teacher    fkl  6305 on_policy_s6305 - off_policy_s6305  0.003150 -0.001632  0.007950        120
-                   teacher    fkl  6305        off_policy_s6305 - original -0.040352 -0.056581 -0.026235        120
-                   teacher    fkl  6305         on_policy_s6305 - original -0.037202 -0.053272 -0.021979        120
+exact_spec_original_gamma4     tv  6304 on_policy_s6304 - off_policy_s6304  0.013989  0.009508  0.018908        120
+exact_spec_original_gamma4     tv  6304        off_policy_s6304 - original -0.020928 -0.029936 -0.013695        120
+exact_spec_original_gamma4     tv  6304         on_policy_s6304 - original -0.006939 -0.015913  0.000858        120
+exact_spec_original_gamma4     tv  6305 on_policy_s6305 - off_policy_s6305  0.010719  0.008303  0.013668        120
+exact_spec_original_gamma4     tv  6305        off_policy_s6305 - original -0.022657 -0.032288 -0.014718        120
+exact_spec_original_gamma4     tv  6305         on_policy_s6305 - original -0.011938 -0.021002 -0.004697        120
+exact_spec_original_gamma4    fkl  6304 on_policy_s6304 - off_policy_s6304  0.013863  0.007978  0.020790        120
+exact_spec_original_gamma4    fkl  6304        off_policy_s6304 - original -0.051359 -0.071618 -0.035014        120
+exact_spec_original_gamma4    fkl  6304         on_policy_s6304 - original -0.037497 -0.057548 -0.020250        120
+exact_spec_original_gamma4    fkl  6305 on_policy_s6305 - off_policy_s6305  0.009803  0.005196  0.015173        120
+exact_spec_original_gamma4    fkl  6305        off_policy_s6305 - original -0.051245 -0.070589 -0.035478        120
+exact_spec_original_gamma4    fkl  6305         on_policy_s6305 - original -0.041441 -0.060589 -0.025371        120
+            original_draft     tv  6304 on_policy_s6304 - off_policy_s6304  0.009285  0.004513  0.014153        120
+            original_draft     tv  6304        off_policy_s6304 - original -0.013751 -0.019584 -0.008707        120
+            original_draft     tv  6304         on_policy_s6304 - original -0.004466 -0.011229  0.001903        120
+            original_draft     tv  6305 on_policy_s6305 - off_policy_s6305  0.007742  0.004788  0.010950        120
+            original_draft     tv  6305        off_policy_s6305 - original -0.014465 -0.020650 -0.009039        120
+            original_draft     tv  6305         on_policy_s6305 - original -0.006724 -0.012899 -0.001059        120
+            original_draft    fkl  6304 on_policy_s6304 - off_policy_s6304 -0.007173 -0.020105  0.003501        120
+            original_draft    fkl  6304        off_policy_s6304 - original -0.041618 -0.062199 -0.020686        120
+            original_draft    fkl  6304         on_policy_s6304 - original -0.048791 -0.075250 -0.024461        120
+            original_draft    fkl  6305 on_policy_s6305 - off_policy_s6305  0.005059 -0.003613  0.014453        120
+            original_draft    fkl  6305        off_policy_s6305 - original -0.040277 -0.059485 -0.020761        120
+            original_draft    fkl  6305         on_policy_s6305 - original -0.035218 -0.057092 -0.011535        120
+      own_off_policy_s6304     tv  6304 on_policy_s6304 - off_policy_s6304  0.010218  0.005473  0.015460        120
+      own_off_policy_s6304     tv  6304        off_policy_s6304 - original -0.019205 -0.027566 -0.011534        120
+      own_off_policy_s6304     tv  6304         on_policy_s6304 - original -0.008988 -0.018078 -0.000743        120
+      own_off_policy_s6304     tv  6305 on_policy_s6305 - off_policy_s6305  0.008854  0.006675  0.011187        120
+      own_off_policy_s6304     tv  6305        off_policy_s6305 - original -0.021959 -0.030968 -0.013983        120
+      own_off_policy_s6304     tv  6305         on_policy_s6305 - original -0.013106 -0.022213 -0.004743        120
+      own_off_policy_s6304    fkl  6304 on_policy_s6304 - off_policy_s6304  0.000019 -0.010337  0.009389        120
+      own_off_policy_s6304    fkl  6304        off_policy_s6304 - original -0.042843 -0.068978 -0.016611        120
+      own_off_policy_s6304    fkl  6304         on_policy_s6304 - original -0.042824 -0.068176 -0.016977        120
+      own_off_policy_s6304    fkl  6305 on_policy_s6305 - off_policy_s6305  0.009363  0.001686  0.017990        120
+      own_off_policy_s6304    fkl  6305        off_policy_s6305 - original -0.045718 -0.069724 -0.022667        120
+      own_off_policy_s6304    fkl  6305         on_policy_s6305 - original -0.036354 -0.061934 -0.009679        120
+      own_off_policy_s6305     tv  6304 on_policy_s6304 - off_policy_s6304  0.011358  0.006693  0.016725        120
+      own_off_policy_s6305     tv  6304        off_policy_s6304 - original -0.018507 -0.026025 -0.012593        120
+      own_off_policy_s6305     tv  6304         on_policy_s6304 - original -0.007149 -0.014707 -0.000290        120
+      own_off_policy_s6305     tv  6305 on_policy_s6305 - off_policy_s6305  0.009171  0.006596  0.012039        120
+      own_off_policy_s6305     tv  6305        off_policy_s6305 - original -0.021804 -0.029519 -0.015307        120
+      own_off_policy_s6305     tv  6305         on_policy_s6305 - original -0.012633 -0.020152 -0.006036        120
+      own_off_policy_s6305    fkl  6304 on_policy_s6304 - off_policy_s6304  0.001886 -0.007629  0.010841        120
+      own_off_policy_s6305    fkl  6304        off_policy_s6304 - original -0.043315 -0.064291 -0.022898        120
+      own_off_policy_s6305    fkl  6304         on_policy_s6304 - original -0.041429 -0.061089 -0.021871        120
+      own_off_policy_s6305    fkl  6305 on_policy_s6305 - off_policy_s6305  0.007588 -0.000110  0.016533        120
+      own_off_policy_s6305    fkl  6305        off_policy_s6305 - original -0.045177 -0.065659 -0.026567        120
+      own_off_policy_s6305    fkl  6305         on_policy_s6305 - original -0.037589 -0.058579 -0.015434        120
+       own_on_policy_s6304     tv  6304 on_policy_s6304 - off_policy_s6304  0.009121  0.005040  0.014219        120
+       own_on_policy_s6304     tv  6304        off_policy_s6304 - original -0.018507 -0.027217 -0.011018        120
+       own_on_policy_s6304     tv  6304         on_policy_s6304 - original -0.009386 -0.018638 -0.001127        120
+       own_on_policy_s6304     tv  6305 on_policy_s6305 - off_policy_s6305  0.008630  0.006347  0.011246        120
+       own_on_policy_s6304     tv  6305        off_policy_s6305 - original -0.022024 -0.031793 -0.013779        120
+       own_on_policy_s6304     tv  6305         on_policy_s6305 - original -0.013394 -0.022669 -0.005332        120
+       own_on_policy_s6304    fkl  6304 on_policy_s6304 - off_policy_s6304  0.003347 -0.004043  0.010953        120
+       own_on_policy_s6304    fkl  6304        off_policy_s6304 - original -0.047436 -0.074984 -0.020780        120
+       own_on_policy_s6304    fkl  6304         on_policy_s6304 - original -0.044090 -0.071518 -0.017254        120
+       own_on_policy_s6304    fkl  6305 on_policy_s6305 - off_policy_s6305  0.006361 -0.002028  0.015697        120
+       own_on_policy_s6304    fkl  6305        off_policy_s6305 - original -0.050051 -0.076068 -0.026475        120
+       own_on_policy_s6304    fkl  6305         on_policy_s6305 - original -0.043690 -0.072179 -0.017362        120
+       own_on_policy_s6305     tv  6304 on_policy_s6304 - off_policy_s6304  0.010522  0.005748  0.015922        120
+       own_on_policy_s6305     tv  6304        off_policy_s6304 - original -0.021454 -0.030707 -0.013508        120
+       own_on_policy_s6305     tv  6304         on_policy_s6304 - original -0.010932 -0.021061 -0.001927        120
+       own_on_policy_s6305     tv  6305 on_policy_s6305 - off_policy_s6305  0.008801  0.006106  0.011795        120
+       own_on_policy_s6305     tv  6305        off_policy_s6305 - original -0.024201 -0.034090 -0.015649        120
+       own_on_policy_s6305     tv  6305         on_policy_s6305 - original -0.015401 -0.025393 -0.006297        120
+       own_on_policy_s6305    fkl  6304 on_policy_s6304 - off_policy_s6304  0.000950 -0.009353  0.010920        120
+       own_on_policy_s6305    fkl  6304        off_policy_s6304 - original -0.047635 -0.075162 -0.020614        120
+       own_on_policy_s6305    fkl  6304         on_policy_s6304 - original -0.046684 -0.074573 -0.018861        120
+       own_on_policy_s6305    fkl  6305 on_policy_s6305 - off_policy_s6305  0.007464 -0.002080  0.017295        120
+       own_on_policy_s6305    fkl  6305        off_policy_s6305 - original -0.051219 -0.078457 -0.026385        120
+       own_on_policy_s6305    fkl  6305         on_policy_s6305 - original -0.043754 -0.072915 -0.015145        120
+                   teacher     tv  6304 on_policy_s6304 - off_policy_s6304  0.012226  0.007645  0.017318        120
+                   teacher     tv  6304        off_policy_s6304 - original -0.015491 -0.022615 -0.008663        120
+                   teacher     tv  6304         on_policy_s6304 - original -0.003265 -0.011252  0.004367        120
+                   teacher     tv  6305 on_policy_s6305 - off_policy_s6305  0.009764  0.007611  0.012063        120
+                   teacher     tv  6305        off_policy_s6305 - original -0.017897 -0.025497 -0.010932        120
+                   teacher     tv  6305         on_policy_s6305 - original -0.008133 -0.015527 -0.001057        120
+                   teacher    fkl  6304 on_policy_s6304 - off_policy_s6304  0.011167  0.005806  0.016979        120
+                   teacher    fkl  6304        off_policy_s6304 - original -0.038870 -0.056580 -0.023070        120
+                   teacher    fkl  6304         on_policy_s6304 - original -0.027704 -0.046728 -0.009674        120
+                   teacher    fkl  6305 on_policy_s6305 - off_policy_s6305  0.009306  0.005859  0.012828        120
+                   teacher    fkl  6305        off_policy_s6305 - original -0.040373 -0.057980 -0.024915        120
+                   teacher    fkl  6305         on_policy_s6305 - original -0.031067 -0.048268 -0.015183        120

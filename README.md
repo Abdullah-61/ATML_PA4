@@ -64,6 +64,12 @@ Runtime on a T4: Task 1 about 1.7 h, Task 2 about 1 h (Part B) + 20 min (Parts A
   `results/task2/report/B3_vs_baselines.{md,csv}` and `B3_resources_and_protocol.json`, and the run log is
   `results/task2/run_log_b3_colab.txt`.
 
+* Task 3 correction: an earlier Task 3 run called `model.generate()` without `repetition_penalty`, so the Qwen2.5-Instruct
+  `generation_config.json` default (`repetition_penalty: 1.1`) was applied to every Hugging Face-generated sample (teacher and
+  student rollouts, prefix banks, consistency samples, greedy and temperature-1 answer runs) but not to the speculative and
+  target-only samplers in `task3/spec_decode.py`. The calls in `task3/distill.py` and `task3/evaluate3.py` now pass
+  `repetition_penalty=1.0` and all of Task 3 was rerun; `results/task3` contains only the rerun.
+
 ## Attribution
 
 All code in this repository was written for this assignment, with AI coding assistance (Claude Code). The report text and

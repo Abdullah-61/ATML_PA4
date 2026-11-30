@@ -125,7 +125,7 @@ def sample_responses(model, tok, prompts, cap, seed, batch=1):
             inp[i, L - len(x):] = torch.tensor(x); att[i, L - len(x):] = 1
         torch.manual_seed(seed + b); torch.cuda.manual_seed_all(seed + b)
         gen = model.generate(input_ids=inp.to(model.device), attention_mask=att.to(model.device), max_new_tokens=cap, do_sample=True, temperature=1.0,
-                             top_p=1.0, top_k=0, pad_token_id=tok.pad_token_id, eos_token_id=list(eos))[:, L:].cpu().tolist()
+                             top_p=1.0, top_k=0, repetition_penalty=1.0, pad_token_id=tok.pad_token_id, eos_token_id=list(eos))[:, L:].cpu().tolist()
         for g in gen:
             resp, term = [], "cap"
             for t in g:

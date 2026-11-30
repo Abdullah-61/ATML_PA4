@@ -1,5 +1,5 @@
                             draft    n  tokens_per_s  draft_ms_per_round  accepted_per_examined
-          off_policy_s6304:merged 24.0     23.865716          121.700674               0.887335
-off_policy_s6304:unmerged_wrapper 24.0     18.029877          173.548872               0.886646
-           on_policy_s6304:merged 24.0     22.724587          122.834145               0.870070
- on_policy_s6304:unmerged_wrapper 24.0     17.009955          175.604611               0.868523
+          off_policy_s6304:merged 24.0     21.442353          133.973512               0.884825
+off_policy_s6304:unmerged_wrapper 24.0     16.208540          190.695445               0.884825
+           on_policy_s6304:merged 24.0     21.056369          133.193810               0.877234
+ on_policy_s6304:unmerged_wrapper 24.0     15.898406          190.858769               0.876649

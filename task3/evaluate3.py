@@ -145,7 +145,7 @@ def accuracy_eval(model, tok, prompts, sample, seed=6304, batch=20, name=""):
             for i, x in enumerate(ids):
                 inp[i, L - len(x):] = torch.tensor(x); att[i, L - len(x):] = 1
             torch.manual_seed(seed + b); torch.cuda.manual_seed_all(seed + b)
-            kw = dict(do_sample=True, temperature=1.0, top_p=1.0, top_k=0) if sample else dict(do_sample=False)
+            kw = dict(do_sample=True, temperature=1.0, top_p=1.0, top_k=0, repetition_penalty=1.0) if sample else dict(do_sample=False, repetition_penalty=1.0, temperature=None, top_p=None, top_k=None)
             gen = model.generate(input_ids=inp.to(model.device), attention_mask=att.to(model.device), max_new_tokens=cap, pad_token_id=tok.pad_token_id,
                                  eos_token_id=list(eos), **kw)[:, L:].cpu().tolist()
             for p, g in zip(chunk, gen):

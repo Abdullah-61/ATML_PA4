@@ -39,3 +39,7 @@ python make_report3.py --in results3 --out results3/report
   `\boxed{}` if present, otherwise the last number. Speculative generations are never used to rank standalone accuracy.
 * The decode loop is the Hugging Face eager path with one Python-level forward per proposal, so draft and target step times on this
   T4 are close (see `report/S_isolated_decode_costs.md`); all speed numbers are specific to this implementation and GPU.
+
+## Sampling note
+
+`model.generate()` inherits `repetition_penalty: 1.1` from the Qwen2.5-Instruct `generation_config.json` unless it is overridden. Every `generate()` call in `distill.py` and `evaluate3.py` passes `repetition_penalty=1.0` (and, for greedy decoding, `temperature/top_p/top_k=None`) so that Hugging Face sampling matches the pure temperature-1 distribution used by the student-written speculative and target-only samplers.
