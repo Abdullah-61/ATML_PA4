@@ -25,6 +25,3 @@ cd task2 && python run_task2.py --data-dir ../atml-pa4-datasets --out results2 -
 cd task2 && python run_task2.py --data-dir ../atml-pa4-datasets --out results2 --stages b3   # needs a written PREDICTION line in b3_prediction.md
 cd task3 && python run_task3.py --data-dir ../atml-pa4-datasets --out results3 && python make_report3.py --in results3
 ```
-
-Approximate T4 runtime: Task 1 1.7 h, Task 2 1.3 h, Task 3 5 h. `kaggle/build*.py` build the Kaggle kernels used (replace
-`YOUR_KAGGLE_USERNAME`). Model checkpoints and LoRA adapters (`*.pt`) are not committed; large `*.jsonl` results are gzipped.
