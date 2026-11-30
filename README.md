@@ -70,11 +70,4 @@ Runtime on a T4: Task 1 about 1.7 h, Task 2 about 1 h (Part B) + 20 min (Parts A
   target-only samplers in `task3/spec_decode.py`. The calls in `task3/distill.py` and `task3/evaluate3.py` now pass
   `repetition_penalty=1.0` and all of Task 3 was rerun; `results/task3` contains only the rerun.
 
-## Attribution
 
-All code in this repository was written for this assignment, with AI coding assistance (Claude Code). The report text and
-analysis are the student's own, per the course AI-usage policy. Algorithms follow the cited papers (Wanda, AWQ, OWL, ShortGPT,
-FlashAttention, Longformer, linear attention, Zoology/MQAR, SnapKV, KIVI, speculative decoding, DistillSpec, GKD, LoRA). The
-HellaSwag preprocessing in `task1/data.py` re-implements the `lm-evaluation-harness` `hellaswag` task preprocessing (MIT-licensed).
-The MQAR generator, frozen data and KV-retrieval prompts are the course's. Models are from the Qwen2.5 family (Alibaba, see the
-model cards for licences).
