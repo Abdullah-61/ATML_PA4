@@ -1,4 +1,4 @@
-# ATML PA4 (Fall 2026): Compression, Attention/KV memory, Speculative decoding
+# ATML PA4 : Compression, Attention/KV memory, Speculative decoding
 
 Code, saved results and report-table generators for PA4 (EE-5102 / CS-6304). All runs used a single Tesla T4
 (Kaggle script kernels; Task 2 B3 on a Colab T4).
