@@ -9,7 +9,8 @@ Code, saved results and report-table generators for PA4 (EE-5102 / CS-6304). All
 | 2 | Exact attention operators, MQAR associative recall, KV-cache compression of `Qwen/Qwen2.5-1.5B-Instruct` | [`task2/`](task2/README.md) | [`results/task2/`](results/task2) |
 | 3 | Exact speculative sampling, LoRA draft distillation (off-policy vs on-policy), speculative benchmark | [`task3/`](task3/README.md) | [`results/task3/`](results/task3) |
 
-Each `results/taskN/report/` folder holds the tables (`.md`, `.csv`) and figures, generated from the saved results by
+Notebooks [`task1.ipynb`](task1.ipynb), [`task2.ipynb`](task2.ipynb), [`task3.ipynb`](task3.ipynb) show the saved tables and
+figures per research question. Each `results/taskN/report/` folder holds the tables (`.md`, `.csv`) and figures, generated from the saved results by
 `make_report*.py`.
 
 ## Reproduction
@@ -27,20 +28,3 @@ cd task3 && python run_task3.py --data-dir ../atml-pa4-datasets --out results3 &
 
 Approximate T4 runtime: Task 1 1.7 h, Task 2 1.3 h, Task 3 5 h. `kaggle/build*.py` build the Kaggle kernels used (replace
 `YOUR_KAGGLE_USERNAME`). Model checkpoints and LoRA adapters (`*.pt`) are not committed; large `*.jsonl` results are gzipped.
-
-## Deviations
-
-* Task 1: Q2 has no clipping search; Wanda statistics come from the dense model in one calibration pass.
-* Task 2: window/dilated attention use dense boolean masks and linear attention the masked quadratic form, so their measured
-  memory is not an efficient-kernel result; KV quantization is evaluated by dequantizing real packed tensors into an FP16 cache.
-* Task 3: the course `setup_data.py --prefix-banks` fails under `transformers==4.57.1`, so `evaluate3.make_course_banks`
-  re-implements it. LoRA is implemented by hand (no PEFT).
-* Task 3: `generate()` inherits `repetition_penalty: 1.1` from the Qwen2.5-Instruct `generation_config.json`. An earlier run
-  therefore sampled with a penalty that the speculative sampler did not use. Both `generate()` calls now pass
-  `repetition_penalty=1.0` and all of Task 3 was rerun; `results/task3` contains only the rerun.
-
-## Attribution
-
-The MQAR generator, frozen data and KV-retrieval prompts are the course's. `task1/data.py` re-implements the
-`lm-evaluation-harness` HellaSwag preprocessing (MIT). Algorithms follow the cited papers (Wanda, AWQ, OWL, FlashAttention,
-Zoology, SnapKV, KIVI, Leviathan et al., DistillSpec, GKD, LoRA).
